@@ -1,27 +1,27 @@
 # Market Research
-_Generated: 2026-11-28 02:56 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-01 02:55 UTC via Perplexity sonar-pro_
 
-## 2026-11-28 Pre-Market Research
+## 2026-12-01 Pre-Market Research
 
 ### Macro Context
-- **US futures:** No live pre-market session exists today, Saturday, November 28; the latest available Friday data showed S&P 500 futures up about 1.7% and Nasdaq-100 futures up about 2.4%.[1][7]
-- **US economic releases:** No major US releases, including CPI, payrolls, PPI, jobless claims, or an FOMC decision, are scheduled for Saturday.[5][8]
-- **Federal Reserve:** No Fed speaker event or scheduled Fed communication is listed for today; the latest calendar result shows the prior week’s Beige Book and holiday-shortened trading schedule.[5]
-- **Asia:** The latest reported session was broadly higher, with Japan’s Nikkei up 4.0%, Hong Kong’s Hang Seng up 1.3%, Shanghai up 1.9%, South Korea’s KOSPI up 0.9%, and Australia’s ASX 200 up 2.8%.[2]
-- **Europe:** The latest reported European moves were positive, with the FTSE 100 up 3.4% and Germany’s DAX up 2.6%.[2]
+- **US futures:** S&P 500 futures were up about 0.1% and Nasdaq 100 futures were higher overnight, with one late report showing a gain of roughly 1.2% for Nasdaq futures.[9][5]
+- **US data:** Scheduled releases include final November S&P Global Manufacturing PMI at 9:45 a.m. ET, ISM Manufacturing PMI and JOLTS job openings at 10:00 a.m., plus API crude inventories later in the day; no CPI, NFP, PPI, jobless claims, or FOMC decision is scheduled.[4]
+- **Fed events:** Vice Chair for Supervision Michelle Bowman is scheduled to testify before the House Financial Services Committee at 10:00 a.m. ET on oversight of prudential regulators.[1][4]
+- **Asia:** Asian equities were mixed, while rising US Treasury yields supported the dollar as markets focused on Fed policy and the AI trade.[9]
+- **Europe:** European market direction was not clearly established in the available overnight reports; the cited global-market coverage primarily described mixed Asia trading and slightly higher US futures.[9]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY’s most material recent driver is a broad technology and semiconductor rebound: the S&P 500 gained 5.6% during the holiday-shortened week, with AI and chip stocks leading, lifting SPY sharply on Nov. 27.[1][3] Hawkish Federal Reserve expectations—including high odds of a December rate hike—remain a macro risk for today’s next session, while holiday-thinned liquidity may amplify volatility.[4][7]
-- **QQQ** (regime: `unknown`): QQQ closed 2.69% higher at $650.99 on Friday as technology and growth stocks rebounded, following the prior week’s AI- and semiconductor-led selloff.[1][9] Recent ETF flows were supportive, with QQQ reportedly recording a $2.88 billion inflow on November 25 and broader November inflows approaching records, though tariff uncertainty, elevated-rate expectations, and ongoing AI-spending concerns remain potential price risks.[3][4][8]
-- **TLT** (regime: `unknown`): TLT-specific flows were notable: ETF Channel reported approximately **$1.4 billion of weekly inflows**, increasing shares outstanding by 2.8%.[2] Broader rate sentiment remains the key price driver, with recent Treasury rallies and falling yields amid weaker equities and lower oil supporting long-duration bonds, while conflicting inflation and Fed-rate expectations add volatility risk.[3][4]
-- **GLD** (regime: `unknown`): GLD faces mixed but volatile drivers: it rose 1.58% to $332.61 on Nov. 27, while gold remains pressured by expectations of a December Fed rate hike, higher yields, and a stronger dollar.[6][7] Recent fund flows remain a negative ETF-specific signal, with GLD reportedly losing about 10 tonnes amid roughly $2.2 billion of weekly global gold-ETF outflows; central-bank buying provides an offsetting support.[2][3]
+- **SPY** (regime: `unknown`): SPY closed November 30 at $732.92, up 0.63%, as a broader S&P 500 rebound was supported by gains in chipmakers and technology stocks; the index’s 5.6% holiday-shortened weekly advance remains the key positive backdrop.[4][5] Near-term risks include expectations that AI-related capital-expenditure momentum may be peaking, while recent inflation data and upcoming economic releases could influence Treasury yields and rate expectations.[3][6]
+- **QQQ** (regime: `unknown`): QQQ rose 1.10% to $658.15 on November 30 as technology and semiconductor shares extended their post-Thanksgiving rally, though Nvidia weakness ahead of potential congressional testimony remains a sector-specific risk.[1][8] Near-term macro catalysts include the November U.S. jobs report due December 4 and elevated Treasury yields, while recent QQQ outflow reports and heightened volatility could add pressure today.[1][9]
+- **TLT** (regime: `unknown`): TLT faces a near-term headwind from higher long-term Treasury yields: the 10-year yield recently approached 5%, while markets fully priced a December Fed rate hike; TLT fell about 1.2% in the latest session.[1] ETF-specific flow data also showed an approximately $1.4 billion increase in TLT shares outstanding, potentially providing offsetting demand.[5]
+- **GLD** (regime: `unknown`): GLD faces continued downside pressure as gold prices weaken amid a stronger U.S. dollar, rising Treasury yields, and expectations for a December Federal Reserve rate hike; GLD reportedly lost more than $1.64 billion in November outflows.[2][4] Gold’s recent selloff and ETF redemptions remain the key near-term drivers, while upcoming U.S. jobs data could influence rate expectations and gold’s direction.[2]
 
 ### Risk Flags
-- **Today, Saturday, Nov. 28:** No US equity trading session; the Fed blackout period begins and continues through the Dec. 9 policy decision.[7][10]
-- **Monday, Nov. 30:** Month-end rebalancing and Chicago PMI are scheduled, which may increase flows and short-term volatility; FactSet and Credo report earnings after the close.[1][9]
-- **Tuesday, Dec. 1:** JOLTS job openings, ISM Manufacturing PMI, and construction spending are scheduled at 10:00 a.m. ET.[5][10]
-- **Wednesday–Thursday, Dec. 2–3:** ADP employment data arrive Wednesday, followed by weekly jobless claims and ISM Services PMI Thursday; Salesforce, Marvell, Snowflake, and other companies are scheduled to report earnings during the week.[2][10]
-- **Friday, Dec. 4:** The November Employment Situation report, including nonfarm payrolls and unemployment, is due at 8:30 a.m. ET and is the week’s primary scheduled macro-volatility event.[6][8]
+- **Today, Dec. 1:** JOLTS job openings and ISM manufacturing PMI are scheduled for 10:00 a.m. ET; both can affect rate and growth expectations.[1][9]
+- **Today after the close:** CrowdStrike, Marvell Technology, NetApp, Okta, and MongoDB are scheduled to report earnings, creating potential single-stock and technology-sector volatility.[3][5]
+- **Thursday, Dec. 3:** ISM services PMI is scheduled for 10:00 a.m. ET.[8]
+- **Friday, Dec. 4:** The November employment report is due at 8:30 a.m. ET, making it the week’s primary scheduled macro risk event.[1][2]
+- **Next week:** The FOMC rate decision is scheduled for Dec. 9, followed by November CPI on Dec. 10; neither occurs during this week.[1][2]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
