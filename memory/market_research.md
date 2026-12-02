@@ -1,26 +1,27 @@
 # Market Research
-_Generated: 2026-12-02 11:05 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-02 15:47 UTC via Perplexity sonar-pro_
 
 ## 2026-12-02 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were down about 0.3%–0.4%, while Nasdaq-100 futures fell roughly 1.0%–1.1% in pre-market trading.[1][4]
-- **US economic data:** No scheduled CPI, NFP, FOMC decision, PPI, or weekly jobless-claims release was identified in the available results for today.
-- **Fed events:** No confirmed Federal Reserve speaker or other Fed event was identified in the available results for today.
-- **Europe:** Early trading was higher, with the DAX up 0.2%, CAC 40 up 0.8%, and FTSE 100 up 0.3%.[2]
-- **Asia:** The Nikkei 225 rose 0.5%, South Korea’s Kospi gained 1.2%, Shanghai edged up 0.4%, and Hong Kong’s Hang Seng fell 0.6%.[2]
+- **US futures:** S&P 500 futures were modestly lower, while Nasdaq 100 futures were down more sharply; snapshots ranged from roughly \(-0.04\%\) to \(-0.4\%\) for S&P futures and \(-0.5\%\) to \(-1.0\%\) for Nasdaq futures.[1][4][6]
+- **US economic data:** ADP’s private-employment report showed a gain of 76,000 jobs; the available results did not verify additional releases such as CPI, NFP, PPI, jobless claims, or an FOMC decision today.[3]
+- **Fed events:** The available results did not identify a confirmed Federal Reserve speaker or scheduled Fed event for December 2.[4]
+- **Asia:** South Korea’s Kospi rose 1.2%, supported by gains in SK Hynix and Samsung Electronics.[2]
+- **Europe:** Early trading was higher, with Germany’s DAX up 0.2% and France’s CAC 40 up 0.8%.[2]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY rose 0.84% to $739.05 on Dec. 1, led by a continued rebound in AI and semiconductor shares, while higher Treasury yields near 5% limited gains.[4][6] Today’s main catalysts are before-open bank earnings and after-close Salesforce and Snowflake results; no major U.S. macro release is confirmed for Dec. 2.[1][5]
-- **QQQ** (regime: `unknown`): QQQ’s main near-term catalyst is the after-close Salesforce and Snowflake earnings reports, given the ETF’s sensitivity to software and technology stocks; no major U.S. macro release is scheduled for December 2.[1] The prior session’s tech-led rebound lifted QQQ 1.72% to $670.01, with semiconductor and AI-related shares providing support, while November payroll data due December 4 remains a broader macro risk.[4][3]
-- **TLT** (regime: `unknown`): TLT faces conflicting rate signals: futures imply roughly 96% odds of a December Fed hike and 68% odds of another in January, pressuring long-duration Treasuries, while TLT recently rose despite those expectations.[1] ETF-specific flow data show approximately $1.4 billion of inflows over the latest week, potentially providing support, but the December 4 jobs report is the next major catalyst for yields and TLT.[2]
-- **GLD** (regime: `unknown`): GLD faces a negative macro backdrop: a firmer U.S. dollar, elevated Treasury yields, and expectations of further Federal Reserve tightening are weighing on non-yielding gold, while the ETF remains in a broader downtrend.[2][4] Near-term volatility may increase around upcoming U.S. employment data and the Fed decision; no material ETF-specific filing or structural news was identified.[2]
+- **SPY** (regime: `unknown`): SPY is indicated roughly flat near $739 as renewed selling in semiconductor stocks offsets rotation into industrials and other value sectors; NVIDIA weakness is linked to reported diversion of some chips to China.[1] Near-term catalysts include November ADP payrolls, Friday’s employment report, and after-close Salesforce and Snowflake earnings, while elevated Treasury yields and expectations of a December 9 Fed rate hike continue to pressure growth-sensitive shares.[2][4][7]
+- **QQQ** (regime: `unknown`): QQQ faces near-term pressure as Nasdaq-100 futures fell about 1% amid weakening AI-linked shares, rising Treasury yields, and renewed concern over Federal Reserve policy.[6][10] The main scheduled catalyst is after-hours Salesforce and Snowflake earnings, which could materially affect QQQ’s software and technology exposure; no major U.S. macro release is scheduled today.[2]
+- **TLT** (regime: `unknown`): TLT faces a negative macro backdrop today: the 10-year Treasury yield rose above 5%, reportedly driven by renewed inflation and Fed-hike concerns, which pressures long-duration Treasury prices.[2][7] This is partly offset by an approximately $1.4 billion weekly inflow into TLT, while the ETF was little changed premarket after a roughly 2% prior-session decline.[1][2]
+- **GLD** (regime: `unknown`): GLD faces mixed drivers today: a stronger U.S. dollar, rising Treasury yields, and increased expectations of further Federal Reserve tightening have pressured gold, while UBS maintained a bullish long-term gold outlook with a $5,000/oz end-2027 target.[1][5] ETF-specific flows are a headwind, with approximately $1.2 billion in GLD outflows and a 1% week-over-week decline in shares outstanding.[6]
 
 ### Risk Flags
-- **Dec. 2 earnings:** Salesforce, Snowflake, and Zscaler are scheduled to report after the close, creating concentrated risk in software and cloud shares.[3][5]
-- **Broader earnings:** Roughly 25–34 companies are scheduled to report today, including Macy’s, Five Below, and C3.ai.[4][5][8]
-- **Fed event:** No FOMC decision is scheduled today; the next meeting is Dec. 8–9 and includes updated economic projections.[1][2]
-- **Macro calendar:** No major CPI, payrolls, or other top-tier US macro release was identified in the available results for today or the remainder of this week.
+- **Dec. 2:** ADP private-payrolls data are scheduled at 8:15 a.m. ET, providing an early labor-market signal ahead of Friday’s employment report.[5][6]
+- **Dec. 2:** Major earnings include Macy’s before the open and Salesforce and Snowflake after the close; Salesforce is the most prominent US index constituent among the listed reports.[3][7]
+- **Dec. 3:** Weekly initial jobless claims, S&P Global services PMI, ISM services, and factory orders are scheduled, creating several potential rate-sensitive data catalysts.[8][9]
+- **Dec. 4:** The November US employment report is scheduled for 8:30 a.m. ET, making it the week’s primary macro volatility risk.[5][8][9]
+- **Dec. 8–9:** The next FOMC meeting, including updated economic projections and a press conference, is scheduled for the following week rather than this week.[1][2]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
