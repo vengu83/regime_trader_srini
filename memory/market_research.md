@@ -1,27 +1,27 @@
 # Market Research
-_Generated: 2026-12-05 02:06 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-05 02:37 UTC via Perplexity sonar-pro_
 
 ## 2026-12-05 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were down about 1.49% and Nasdaq 100 futures down about 2.64% in the latest available pre-market quote.[7]
-- **US economic data:** No major US releases are scheduled for Saturday, December 5; the weekly release calendar shows no entries for the date.[9]
-- **Fed events:** The Federal Reserve calendar does not show a speech or other public Fed event for December 5; listed December events begin on later dates.[2]
-- **Asia:** Asian equities were broadly lower, with the Nikkei 225 down 2.78% and Asia-Pacific markets down about 1.77% on average.[3][4]
-- **Europe:** European markets were mixed to modestly higher, with the FTSE 100 up 0.45%, DAX up 0.40%, and CAC 40 down 0.22%.[4]
+- **US futures:** S&P 500 futures were down 1.49% and Nasdaq 100 futures down 2.64% in the latest available quotes.[8]
+- **US economic data:** No major US releases are scheduled for Saturday, December 5; the FRED calendar lists no releases for the date.[10]
+- **Fed events:** The Federal Reserve calendar lists Governor Lisa Cook’s 2:15 p.m. speech and Governor Christopher Waller’s discussion for December 5.[2]
+- **Asia:** Asian equities were broadly lower, with the regional index aggregate down 1.77%; Japan’s Nikkei 225 fell 2.78%.[4][5]
+- **Europe:** European equities were mixed, with the aggregate up 0.08%; the FTSE 100 and DAX rose while the CAC 40 declined.[4][5]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY faces a bearish near-term backdrop: it fell roughly 1.5% on December 4 as technology and semiconductor shares weakened ahead of the jobs report, while broader equity futures were also lower.[5][6] Markets are also pricing a possible Federal Reserve rate hike in December and early 2027, with concerns about elevated valuations and the sustainability of AI-related investment adding pressure to growth-heavy S&P 500 sectors.[1][4]
-- **QQQ** (regime: `unknown`): QQQ faces downside pressure after reports that OpenAI revenue stalled below internal targets and renewed scrutiny of Nvidia, a major holding, intensified concerns about AI monetization and semiconductor exposure.[2] A weak November payrolls report also adds uncertainty around Federal Reserve policy, while Anthropic’s planned Nasdaq-100 inclusion on December 21 could create near-term index-related ETF buying.[3][9]
-- **TLT** (regime: `unknown`): TLT faces a near-term headwind from reports that the 10-year Treasury yield has returned above 5% and markets are pricing a December Fed hike, which pressures long-duration bond prices.[1][5] Offsetting that, TLT recorded an estimated $1.63 billion inflow—about 3.4% of assets—on December 2, indicating substantial buying demand.[2]
-- **GLD** (regime: `unknown`): U.S. November payrolls unexpectedly fell by 6,000, pushing Treasury yields and the dollar lower while supporting a rebound in gold—an immediate positive macro driver for GLD today.[1] However, recent GLD outflows, including an estimated $1.2 billion week-over-week reduction in assets/shares, may limit upside and signal continued investor caution.[8]
+- **SPY** (regime: `unknown`): SPY faces a risk-off backdrop after Friday’s S&P 500 decline of about 1.5%, led by a roughly 2.6% drop in the Nasdaq 100 as chip and other technology shares sold off.[5][10] Near-term drivers include weaker-than-expected payroll signals, falling jobless claims, and expectations of a December Fed rate hike; continued rotation toward defensive sectors and concerns about stretched AI-related valuations could weigh on SPY’s technology-heavy holdings.[1][3][6]
+- **QQQ** (regime: `unknown`): QQQ faces near-term pressure after reports that OpenAI revenue growth stalled below its internal target, raising concerns about AI monetization, while scrutiny of Nvidia adds risk to one of the ETF’s largest holdings.[2] QQQ fell 2.63% on Dec. 4, with weak payroll-related rate uncertainty and technology-sector weakness adding to the downside pressure.[5][7]
+- **TLT** (regime: `unknown`): TLT faces a mixed macro backdrop: the 10-year Treasury yield is reportedly back above 5%, while markets price a December Fed hike and potentially another in January—conditions that can pressure long-duration bond prices.[1][5] Offsetting this, TLT recorded an estimated $1.63 billion inflow, its largest since August, indicating substantial recent demand for the ETF.[2]
+- **GLD** (regime: `unknown`): GLD rose 1.19% to $346.91 on Dec. 4 and gained 3.74% over five sessions, supported by weak U.S. November payrolls, lower Treasury yields, and a softer dollar, which reduced near-term rate concerns.[1][2] The main offset is continued uncertainty over a possible December Fed hike and recent gold-backed ETF outflows, including roughly $1.37 billion from GLD over 30 days.[5][9]
 
 ### Risk Flags
-- **Today, Saturday, Dec. 5:** US equities are closed; no scheduled market-moving US releases are identified.
-- **Dec. 8–9:** The FOMC meets, with the policy decision, economic projections, and Chair press conference scheduled for Dec. 9 at 2:00–2:30 p.m. ET; a 25-basis-point hike is widely expected, with some risk of a larger move.[1][6][9]
-- **Dec. 10:** November CPI and core CPI are due at 8:30 a.m. ET alongside weekly jobless claims, creating a major rates and equity-volatility window.[1][4]
-- **Dec. 8–10:** Scheduled earnings include Amazon, Synopsys, Adobe, Broadcom, and Ciena; Adobe and Broadcom are the most notable index-constituent announcements listed.[5]
-- **Treasury supply:** Three-year notes are scheduled for auction Dec. 7, a 10-year reopening Dec. 8, and a 30-year reopening Dec. 10, adding potential rate-market sensitivity.[1][10]
+- **Today, Saturday, Dec. 5:** No US equity-session events are scheduled; markets are closed.
+- **Dec. 8–9:** The FOMC meets, with a rate decision, Summary of Economic Projections, and press conference scheduled for Wednesday, Dec. 9.[1][5]
+- **Dec. 10:** November CPI and real-earnings data are due at 8:30 a.m. ET, alongside weekly jobless claims.[1][5]
+- **Earnings risk:** Major index constituents reporting this week include Broadcom, Adobe, Costco, Oracle, AutoZone, lululemon, Synopsys, and Ciena.[2][3]
+- **Other macro risk:** NY Fed inflation expectations and US trade data are scheduled during the week, but no specific geopolitical event was identified in the available calendar results.[4][6]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
