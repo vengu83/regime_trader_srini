@@ -1,27 +1,26 @@
 # Market Research
-_Generated: 2026-12-08 23:42 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-09 04:20 UTC via Perplexity sonar-pro_
 
-## 2026-12-08 Pre-Market Research
+## 2026-12-09 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were up about 0.4%–0.5%, while Nasdaq 100 futures gained roughly 0.7%–0.8% in pre-market trading.[2][4]
-- **US economic data:** No major CPI, NFP, PPI, jobless-claims, or other major statistical release was scheduled for December 8; the Fed calendar lists the next major statistical release, industrial production, for December 16.[1]
-- **Fed events:** The FOMC began its two-day meeting on December 8–9; the Fed calendar did not list a speaker event for December 8, with the next listed speeches on December 11.[1]
-- **Asia:** Major markets rose overnight, including the Nikkei 225 \(+0.65\%\), Hang Seng \(+0.90\%\), Shanghai Composite \(+1.08\%\), and Kospi \(+2.0\%\).[5][6]
-- **Europe:** European equities were mostly higher, with Euro Stoxx 50 futures up about 0.8% and broader European markets positioned for a stronger open.[3][5]
+- **US futures:** S&P 500 futures were roughly flat to slightly lower, while Nasdaq 100 futures were up about 0.3% in the latest available pre-market snapshot.[6][7]
+- **US data/releases:** No CPI, NFP, PPI, or weekly jobless-claims release is scheduled; the key event is the FOMC rate decision, statement, and economic projections at 2:00 p.m. ET, followed by the press conference at 2:30 p.m. ET.[1][4]
+- **Fed events:** Chicago Fed President Austan Goolsbee and Richmond Fed President Thomas Barkin are scheduled to speak at 9:40 a.m. ET; Governors Lisa Cook and Christopher Waller also have events listed later in the day.[4][9]
+- **Asia:** Major Asian markets finished higher, including Japan’s Nikkei \(+0.65\%\), Hong Kong’s Hang Seng \(+0.90\%\), and Shanghai’s Composite \(+1.08\%\).[5]
+- **Europe:** The latest European session was weaker, with the FTSE 100 down \(0.23\%\), Germany’s DAX down \(0.16\%\), and France’s CAC 40 down \(0.43\%\).[5]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY’s main near-term driver is the Federal Reserve decision expected Wednesday: markets broadly price a 25-basis-point hike, while elevated Treasury yields and SPY’s large technology weighting leave it sensitive to a more hawkish path.[4][8] A narrow rebound in software and semiconductor stocks, including stabilization in Nvidia, is providing support today, while utilities and consumer staples lag as 10-year yields remain near 5%.[7]
-- **QQQ** (regime: `unknown`): QQQ rose about 0.9% on December 8 as software and cable stocks lifted technology shares, while investors awaited the December 8–9 FOMC meeting.[1] The main near-term risks remain rate-path uncertainty, concerns about AI monetization, and Nvidia’s delayed quarterly filing; a reported roughly $2.7 billion weekly QQQ outflow is an additional ETF-specific headwind.[2][4]
-- **TLT** (regime: `unknown`): TLT faces a negative rate backdrop as the 10-year Treasury yield is around 5.02%, while markets anticipate a potentially hawkish Federal Reserve decision and remain concerned about elevated inflation expectations.[1][2] ETF-specific flow data are more supportive: TLT added about 15.6 million units, a 2.6% week-over-week increase, though the fund was recently down roughly 0.3% at $80.38.[6][9]
-- **GLD** (regime: `unknown`): GLD faces near-term pressure as gold prices retreat ahead of Wednesday’s Federal Reserve policy announcement, while expectations for higher rates, elevated bond yields, and a stronger U.S. dollar remain headwinds.[3][8] No material ETF-specific operational news was identified; GLD closed at $344.61 on Dec. 8, down 0.51% from the prior session.[7]
+- **SPY** (regime: `unknown`): SPY’s main price catalyst today is the Federal Reserve’s policy decision, with markets focused on the rate outcome, projections, and press conference; Thursday’s CPI release is the next major macro risk.[1][5] Recent support came from a rebound in semiconductors and large-cap technology, but continued AI-related weakness—especially Nvidia sensitivity—could weigh on the ETF.[1][9]
+- **QQQ** (regime: `unknown`): QQQ faces pressure from renewed concerns about AI monetization after reports that OpenAI revenue stalled, alongside Nvidia’s delayed filing and disclosed financial-control weaknesses.[2] Today’s FOMC rate decision is the main macro catalyst, with elevated-rate expectations threatening long-duration technology valuations; QQQ also recorded an estimated $2.7 billion weekly outflow.[1][4]
+- **TLT** (regime: `unknown`): TLT faces a key macro catalyst today: markets are focused on the Federal Reserve decision, with reports indicating a December rate hike is fully priced and some traders considering additional tightening; higher yields would pressure long-duration Treasury prices.[2][5] Conversely, recent reports cite Treasury safe-haven demand and substantial TLT inflows—about $1.4 billion, or roughly 2.8% in shares outstanding—which could provide support.[3][8]
+- **GLD** (regime: `unknown`): GLD faces near-term pressure as gold retreats ahead of today’s Federal Reserve policy decision, with traders focused on the risk that higher rates, real yields, or a stronger dollar weigh on bullion demand.[2][6] Offsetting this, recent GLD holdings increased and combined GLD/GLDM flows were modestly positive, while continued central-bank buying provides support.[5][6]
 
 ### Risk Flags
-- **FOMC meeting:** The Federal Reserve’s two-day policy meeting begins today, Dec. 8, and concludes Dec. 9; the decision, projections, and press conference are scheduled for Dec. 9 at 2:00 p.m. ET.[1][6]
-- **US CPI:** November CPI is scheduled for Thursday, Dec. 10, at 8:30 a.m. ET, creating a key rate-expectations and equity-volatility risk.[2][7]
-- **Major earnings:** Broadcom and Adobe report after the close on Dec. 9, while Costco reports after the close on Dec. 10; these are notable index and technology-sector catalysts.[5][9]
-- **Today’s earnings:** AutoZone reports before the open, and Lululemon and Synopsys report after the close on Dec. 8.[9]
-- **Treasury auction and data:** The Treasury is scheduled to sell $42 billion of 10-year notes today, alongside trade and labor-productivity releases at 8:30 a.m. ET.[10]
+- **FOMC decision today, Dec. 9, at 2:00 p.m. ET**, with economic projections/dot plot and a press conference at 2:30 p.m.; this is the week’s primary US equity volatility event.[1][4]
+- **November US CPI, core CPI, and initial jobless claims are scheduled Thursday, Dec. 10, at 8:30 a.m. ET.**[3][5]
+- **Broadcom and Adobe are scheduled to report earnings Wednesday evening**, creating potential after-hours and next-session volatility in technology shares.[3]
+- **Geopolitical risk remains elevated** because of reported tanker incidents near the UAE and continuing Russia–Ukraine tensions, with possible implications for energy and commodity markets.[6]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
