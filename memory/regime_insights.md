@@ -1,6 +1,6 @@
 # Regime Insights
 
-_Updated 2026-12-11 by Market Open Analysis_
+_Updated 2026-12-11 by Midday Scan_
 
 ## Current Regimes
 
