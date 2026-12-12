@@ -1,27 +1,27 @@
 # Market Research
-_Generated: 2026-12-11 09:53 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-12 06:01 UTC via Perplexity sonar-pro_
 
-## 2026-12-11 Pre-Market Research
+## 2026-12-12 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were down about 0.8%, while Nasdaq-100 futures fell roughly 1.0% in pre-market trading.[2]
-- **US economic data:** No major scheduled releases such as CPI, NFP, PPI, jobless claims, or an FOMC decision were listed for today; the Federal Reserve calendar indicates routine statistical releases are deferred to December 28.[1]
-- **Fed speakers:** Chicago Fed President Austan Goolsbee and Richmond Fed President Tom Barkin are scheduled in the morning, followed by Governor Christopher Waller at 2:00 p.m. and Governor Lisa Cook at 2:15 p.m. ET.[3][4]
-- **Asia:** Markets closed sharply lower, led by Japan’s Nikkei 225, which fell 3.76%, while South Korea’s Kospi declined 5.2% and Hong Kong’s Hang Seng fell about 1%.[5][8]
-- **Europe:** European equities opened lower, with the DAX down about 2.0%, the CAC 40 down 1.6%, and the FTSE 100 down 1.3%.[5]
+- **US futures:** There is no active US pre-market session today, Saturday, December 12; CME S&P 500 and Nasdaq futures are closed and reopen Sunday evening.[1]
+- **US economic data:** No regular US cash-market economic releases are scheduled for Saturday; the cited calendar instead lists Friday events and no Saturday US releases.[3]
+- **Fed commentary:** No live US Fed speaker schedule is applicable today; Waller and Cook were listed for Friday, December 11, and had already delivered their remarks.[2][5]
+- **Asia:** Asian markets were broadly lower, with the cited composite down 3.01%; S&P 500 futures were reported 0.16% lower in overnight coverage.[6][9]
+- **Europe:** European markets were also broadly lower, with the cited composite down 0.76% across four markets.[6]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY faces continued downside pressure after falling about 2.9% on December 10, driven by sticky November inflation and a hawkish Federal Reserve stance.[1][2] Weakness in Nvidia and other AI-linked megacaps, alongside concerns about AI-infrastructure financing and a data-center construction pause, is especially material given SPY’s large technology exposure.[2][8]
-- **QQQ** (regime: `unknown`): QQQ faces a negative macro and sector backdrop after the Fed raised rates to 4.00%–4.25% and signaled potential additional 2027 hikes, while renewed concerns about AI-infrastructure spending triggered a broad technology selloff; QQQ was reported down about 3.2%.[2][5] ETF-specific news is that Anthropic is scheduled to join the Nasdaq-100—and therefore QQQ—on December 21, but the near-term focus is likely rate sensitivity and weakness in major AI and semiconductor holdings.[3][4]
-- **TLT** (regime: `unknown`): Long-dated Treasury yields fell to a two-week low Friday as investors sought safe-haven assets amid declining equities, a move that supports TLT’s price because of its long duration.[1] The recent 25-basis-point Fed hike and indications of further 2027 tightening remain an offsetting risk for long-maturity bonds, although TLT rose 0.86% after the decision.[2]
-- **GLD** (regime: `unknown`): GLD faces near-term pressure as spot gold fell below $3,660/oz, with a stronger dollar and expectations of further Federal Reserve tightening weighing on the non-yielding metal.[2][8] Broader physically backed gold ETFs recorded $1.6 billion of November outflows, although GLD’s holdings had recently increased to 1,032.72 tonnes.[3][10]
+- **SPY** (regime: `unknown`): SPY faces pressure from sticky November inflation (3.7% year over year) and a hawkish Federal Reserve outlook, which keep higher-for-longer interest rates as the main macro headwind.[1] Technology and AI-linked shares remain vulnerable after Nvidia-related regulatory concerns and doubts about AI-infrastructure funding, while SPY’s heavy technology exposure amplifies the effect; the ETF partially recovered on Friday after a sharp prior-session decline.[1][4]
+- **QQQ** (regime: `unknown`): QQQ faces a negative macro and sector backdrop after the Fed raised rates to 4.00%–4.25% and signaled potential further tightening, while hot inflation and renewed doubts about AI infrastructure spending triggered a technology selloff.[1] QQQ recovered about 1.3% on Dec. 11, but the AI-related concerns remain the most material near-term price driver; Nasdaq-100 constituent changes, including Anthropic’s planned Dec. 21 addition, are not effective today.[1][6]
+- **TLT** (regime: `unknown`): TLT finished December 11 at $81.78, up 1.58% for the week, as long-duration Treasuries benefited from renewed risk-off demand during an equity sell-off.[1] However, the Fed’s 25-basis-point hike, projections for further 2027 tightening, and 10-year Treasury yields near 5% remain a material headwind for TLT today because higher long-term yields reduce the value of its 20-plus-year bond holdings.[1][3]
+- **GLD** (regime: `unknown`): GLD’s main near-term driver is gold’s reaction to Fed policy: higher U.S. yields, a stronger dollar, and renewed rate-hike expectations have pressured bullion, while a recent rebound followed lower yields and dollar weakness.[3][4][10] ETF-specific flows are modestly supportive, with GLD adding 1.42 tonnes on Fed day and December holdings inflows reaching 1.99 tonnes; GLD closed at $338.14 on Dec. 10 with a -0.06% premium/discount.[1][6]
 
 ### Risk Flags
-- **Fed event:** No FOMC decision is scheduled today; the December 8–9 meeting and press conference have already occurred, with minutes scheduled for December 30.[1]
-- **Economic data:** Friday’s scheduled US item is the Baker Hughes weekly rig count at 1:00 p.m. ET; no major CPI, payrolls, retail-sales, or PPI release is listed for today.[6]
-- **Earnings:** No company with market capitalization above $2 billion is scheduled to report today; Broadcom, Adobe, and Costco were the week’s largest highlighted reporters.[5]
-- **Geopolitical risk:** The US House vote seeking to curb the Iran war and political change in Israel remain active geopolitical factors for markets, with oil and risk sentiment responding to developments.[2][3]
-- **Overall:** Today is relatively light on scheduled US catalysts, but geopolitical headlines and the market’s reaction to the Fed’s hawkish outlook remain risk flags.[2][10]
+- **Today, Saturday, Dec. 12:** US equities are closed; no scheduled cash-market event affects trading today.
+- **Mon., Dec. 14:** Oracle is scheduled to report earnings after the close, creating a potential technology-sector risk event.[1][3]
+- **Tue., Dec. 15:** A Producer Price Index release and scheduled FOMC communications are listed, potentially affecting rates and equity volatility.[10]
+- **Wed., Dec. 16:** Retail-sales and industrial-production data are scheduled, alongside FOMC communications.[10]
+- **Thu., Dec. 17:** Micron is expected to report after the close, while weekly jobless claims and additional FOMC communications are scheduled.[1][3][10]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
