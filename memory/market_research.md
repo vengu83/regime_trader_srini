@@ -1,26 +1,27 @@
 # Market Research
-_Generated: 2026-12-12 10:19 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-12 10:43 UTC via Perplexity sonar-pro_
 
 ## 2026-12-12 Pre-Market Research
 
 ### Macro Context
-- **US futures:** There is no regular US pre-market session today because Saturday, December 12, 2026, is a market holiday; the latest quoted S&P 500 futures were up 0.22% and Nasdaq futures up 1.18%.[1][8]
-- **US economic data:** No major scheduled US releases such as CPI, NFP, PPI, jobless claims, or an FOMC decision are listed for today; the cited calendar instead shows Fed-related events.[3][9]
-- **Fed events:** The calendar lists speeches by Governors Christopher Waller and Lisa Cook, with additional listings for Vice Chair Michelle Bowman and New York Fed President John Williams.[3][6][9]
-- **Overnight international markets:** The latest reported session showed Asia-Pacific markets down an average 3.01% and European markets down 0.76%.[10]
+- **US futures:** S&P 500 futures were up 0.22% at 7,068.75, while Nasdaq futures rose 1.18% to 26,322.50 in the latest available quote.[9]
+- **US economic data:** No regular US cash-session releases are listed for Saturday, December 12; the cited calendars instead show events on surrounding weekdays.[2][5]
+- **Fed events:** The calendar lists speeches by Governors Christopher Waller and Lisa Cook, plus remarks from New York Fed President John Williams.[6][8]
+- **Asia:** Asian markets were lower overall, averaging a 3.01% decline; Japan’s Nikkei 225 fell 3.76% and Shanghai declined 0.65%.[4][10]
+- **Europe:** European markets were lower overall, averaging a 0.76% decline in the latest available session.[10]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY remains sensitive to a recent hawkish Federal Reserve rate hike and guidance for additional 2027 increases, alongside sticky core inflation, which has pressured broad equities. AI-linked megacap weakness—especially Nvidia-related regulatory and data-center concerns—also weighs on the S&P 500’s heavily concentrated technology exposure; SPY closed December 11 at $705.29, up 0.25%.[1][2]
-- **QQQ** (regime: `unknown`): QQQ remains pressured by a hawkish Federal Reserve: the Fed raised rates 25 basis points to 4.00%–4.25% and signaled potential additional 2027 hikes, weighing on long-duration technology valuations.[2][4] Recent concerns about the financing and profitability of large-scale AI infrastructure spending also triggered a technology selloff, although Nasdaq-100 rebalancing changes announced for December 21 may create constituent-level flows rather than an immediate ETF catalyst.[1][4]
-- **TLT** (regime: `unknown`): TLT rose 1.58% for the week to $81.78 as long-duration Treasuries benefited from renewed risk aversion and equity outflows, despite the Fed’s 25-basis-point hike and signal of further tightening.[1] Higher long-term yields—around 5% for the 10-year—and expectations for another possible January 2027 hike remain a headwind for TLT today, while ETF-specific data showed approximately $613.8 million in weekly outflows.[4][8]
-- **GLD** (regime: `unknown`): GLD’s most material near-term driver is macro: reports say stubborn U.S. inflation is supporting rate-hike expectations, while higher real yields and a stronger dollar have pressured gold.[7][8] ETF-specific holdings fell 0.569 tonnes to 1,033.864 tonnes on Dec. 11, a modest negative flow signal; GLD closed at $338.14 with a -0.06% premium/discount.[2][1]
+- **SPY** (regime: `unknown`): SPY faces macro pressure from firm November inflation and a hawkish Federal Reserve stance, alongside continued weakness in technology and AI-related shares tied to funding concerns.[1][3] It recovered modestly on December 11 as technology shares stabilized, but rate expectations and AI-sector volatility remain the key near-term price drivers.[4]
+- **QQQ** (regime: `unknown`): QQQ’s key near-term headwind is the Federal Reserve’s 25-basis-point rate hike to 4.00%–4.25% and hawkish guidance, which pressured growth and technology stocks; QQQ fell 2.11% over the week.[2] AI-infrastructure funding concerns also triggered a sharp technology selloff, while Nasdaq-100 rebalancing additions—including Anthropic—are scheduled for December 21 and may create index-related flows.[1][4]
+- **TLT** (regime: `unknown`): TLT rose 1.58% during the week to close at $81.78 as renewed equity outflows and AI-related risk concerns increased demand for long-duration Treasuries.[1] The key near-term counterweight is elevated long-term yields and expectations for a Fed rate hike to 4.00%–4.25%, which could pressure TLT’s price today.[2][4]
+- **GLD** (regime: `unknown`): GLD’s most relevant near-term driver is a hawkish macro backdrop: persistent U.S. inflation is reinforcing expectations for further Fed tightening, supporting the dollar and weighing on gold.[2][7] ETF holdings also fell by a modest 0.569 tonnes to 1,033.864 tonnes, indicating a small outflow, while GLD closed at $338.14 on Dec. 10 with a -0.06% premium/discount.[1][2]
 
 ### Risk Flags
-- **Saturday, Dec. 12:** US equities are closed; no regular-session trading event is scheduled today.
-- **Geopolitical risk:** US–Iran de-escalation remains a market-sensitive headline risk after recent conflict-related volatility in oil and equities.[2][4]
-- **Monday, Dec. 14:** Oracle is scheduled to report earnings, creating a single-company technology-sector risk.[5][9]
-- **Tuesday, Dec. 15:** A US Producer Price Index release is scheduled; FOMC-related communications are also listed, though the calendar data is inconsistent.[3]
-- **Thursday, Dec. 17:** Micron is scheduled to report earnings, while housing data and weekly unemployment claims are due; results may affect semiconductor and growth stocks.[3][5]
+- **Today, Saturday, Dec. 12:** U.S. exchanges are closed; no scheduled market session events.
+- **Dec. 14:** Oracle reports fiscal Q2 earnings after the close, creating a potential large-cap technology volatility catalyst.[1][2]
+- **Dec. 15:** The Producer Price Index is scheduled, alongside an FOMC-related release listed on the economic calendar.[4]
+- **Dec. 16:** Retail sales and industrial-production data are scheduled, with another FOMC-related release.[4]
+- **Dec. 17:** Micron reports earnings, while weekly jobless claims and housing data are scheduled; geopolitical risk remains elevated amid developments involving Iran, Ukraine, and a potential U.S. government shutdown.[1][4][5]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
