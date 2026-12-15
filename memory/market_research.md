@@ -1,27 +1,26 @@
 # Market Research
-_Generated: 2026-12-15 10:14 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-15 14:49 UTC via Perplexity sonar-pro_
 
 ## 2026-12-15 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were up about 0.6–0.8%, while Nasdaq-100 futures gained roughly 0.6–0.7% in pre-market trading.[2][3][10]
-- **US economic data:** November PPI was scheduled for release at 8:30 a.m. ET; no CPI, payrolls, FOMC decision, or jobless-claims release was identified for today.[6][8]
-- **Fed events:** Vice Chair for Supervision Michelle Bowman had scheduled appearances at 7:00 a.m. and 10:00 a.m. ET, and New York Fed President John Williams was scheduled to speak at 1:15 p.m. ET.[1][6]
-- **Asia:** Asian equities moved lower, with MSCI’s Asia-Pacific ex-Japan index down about 2% amid weakness in technology shares.[10]
-- **Europe:** European markets were lower in early trading, with Euro Stoxx 50 futures down 0.6%, DAX futures down 0.7%, and FTSE futures down 0.4%.[10]
+- **U.S. futures:** S&P 500 and Nasdaq futures are higher pre-market; reports put the S&P up about 0.4–0.8% and Nasdaq futures up about 0.3–1.0%, depending on the timestamp and contract cited.[2][4][7][10]
+- **Economic releases:** November PPI, core PPI, and the Empire State manufacturing index are scheduled for 8:30 a.m. ET; no CPI, NFP, or jobless-claims release is identified in the available calendar.[6][8]
+- **Fed events:** Michelle W. Bowman has scheduled appearances, including at 7:00 a.m. and 10:00 a.m. ET, and New York Fed President John Williams is listed for 1:15 p.m. ET.[6][8]
+- **Asia:** Asian shares fell, with one report describing the regional index as reaching a three-week low.[9]
+- **Europe:** Early European trading was weaker: Germany’s DAX and France’s CAC 40 were down, while reported European index futures also declined.[3][5][9]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY faces pressure from renewed AI-infrastructure funding concerns: chipmakers fell about 3.1% after a data-center project was paused, while Nvidia’s reported governance and regulatory issues add risk to the ETF’s large technology weighting.[1][3] Markets are also focused on the upcoming PPI inflation reading, with expectations for a restrictive Federal Reserve stance and possible further rate increases weighing on equity valuations.[2][5][9]
-- **QQQ** (regime: `unknown`): QQQ faces a mixed session: the Nasdaq-100 is in a pronounced downtrend, while AI-related momentum and resilient large-cap technology holdings provide some support amid broad market weakness and Federal Reserve policy uncertainty.[1][5] The Nasdaq-100’s December rebalance, including new constituents and CoreWeave’s removal, may create short-term index-tracking flows; reports also flag a potential large ETF-demand effect from Anthropic’s inclusion.[2][8]
-- **TLT** (regime: `unknown`): TLT’s main price drivers today are Tuesday’s U.S. PPI release and expectations for further Fed rate hikes in 2027; hotter inflation or higher long-term yields would pressure the long-duration Treasury ETF.[1][2] TLT rose about 0.7% on Dec. 14 as Treasury demand increased amid equity-market weakness, while recent inflows provide a supportive ETF-specific backdrop.[5][7]
-- **GLD** (regime: `unknown`): GLD faces pressure from a stronger U.S. dollar and expectations of additional Federal Reserve rate hikes; spot gold was roughly flat after falling nearly 2% in the prior session. Investors are awaiting today’s U.S. inflation/PPI data, which could drive rates, the dollar, and GLD during the session.[2][8]
+- **SPY** (regime: `unknown`): SPY’s main near-term macro catalyst is November producer-price inflation: the index fell 0.1%, less than the 0.2% decline expected, a modestly hotter-than-forecast reading that could weigh on rate-sensitive stocks[5]. Premarket trading was higher, while Nvidia-related regulatory and AI-spending concerns add pressure on large-cap technology shares, a key SPY exposure[1][2].
+- **QQQ** (regime: `unknown`): Oracle’s stronger-than-expected quarterly results lifted tech sentiment and U.S. equity futures, while November producer prices fell less than forecast—a potentially less favorable inflation signal for rate expectations.[1][3] Nasdaq-100 reshuffling news is also relevant to QQQ: five constituents are due to enter and five to exit before the market opens on Dec. 21.[2]
+- **TLT** (regime: `unknown`): TLT gained 0.68% on Dec. 14, its first close above the 200-day moving average since June, as long-term Treasury yields eased and lower oil prices supported bonds.[1][6] Today’s November producer-price report showed headline prices down 0.1% but core prices up 0.4%, above forecasts, keeping inflation and the Fed’s rate path in focus after its recent rate hike.[5]
+- **GLD** (regime: `unknown`): Gold faced pressure from expectations of higher U.S. interest rates and a strong dollar, while traders awaited the U.S. inflation report; spot bullion had fallen nearly 2% in the prior session before stabilizing[3][10]. A modest rebound was also reported, but the inflation data and rate outlook remain near-term drivers for GLD[8][9].
 
 ### Risk Flags
-- **Today, Dec. 15:** U.S. PPI and core PPI are scheduled for release at 8:30 a.m. ET, alongside the Empire State Manufacturing Index.[3]
-- **Today:** Federal Reserve officials, including Michelle Bowman and John Williams, are scheduled to speak; Bowman also has congressional testimony on bank-regulation oversight.[1][3]
-- **This week:** Major earnings include Micron, Accenture, General Mills, Cintas, CarMax, Nike, Carnival, and Darden; Micron and Nike may be particularly relevant to semiconductor and consumer-equity volatility.[4][5]
-- **Geopolitical risk:** Reports flag ongoing China semiconductor self-sufficiency concerns and Middle East-related oil-price developments as market risks.[9]
-- **FOMC:** No rate decision is scheduled this week; the December 8–9 meeting has passed, with the next listed decision on Dec. 29.[1][9]
+- **Today, Dec. 15:** November PPI and the Empire State manufacturing survey are scheduled for 8:30 a.m. ET, making inflation the key data risk.[6][8]
+- **Today:** Fed Vice Chair for Supervision Michelle Bowman is scheduled to testify at 10:00 a.m. ET; Governor Lisa Cook also has a 2:15 p.m. speech.[2]
+- **Wednesday, Dec. 16:** November retail sales and industrial production are due; housing starts, building permits, and weekly jobless claims follow Thursday.[6]
+- **This week:** Late-season earnings include Oracle today and Micron on Dec. 15 after the close; Pfizer is also listed among today’s reporters.[7][3][5]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
