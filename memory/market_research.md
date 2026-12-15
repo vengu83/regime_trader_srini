@@ -1,27 +1,27 @@
 # Market Research
-_Generated: 2026-12-12 10:43 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-15 10:14 UTC via Perplexity sonar-pro_
 
-## 2026-12-12 Pre-Market Research
+## 2026-12-15 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were up 0.22% at 7,068.75, while Nasdaq futures rose 1.18% to 26,322.50 in the latest available quote.[9]
-- **US economic data:** No regular US cash-session releases are listed for Saturday, December 12; the cited calendars instead show events on surrounding weekdays.[2][5]
-- **Fed events:** The calendar lists speeches by Governors Christopher Waller and Lisa Cook, plus remarks from New York Fed President John Williams.[6][8]
-- **Asia:** Asian markets were lower overall, averaging a 3.01% decline; Japan’s Nikkei 225 fell 3.76% and Shanghai declined 0.65%.[4][10]
-- **Europe:** European markets were lower overall, averaging a 0.76% decline in the latest available session.[10]
+- **US futures:** S&P 500 futures were up about 0.6–0.8%, while Nasdaq-100 futures gained roughly 0.6–0.7% in pre-market trading.[2][3][10]
+- **US economic data:** November PPI was scheduled for release at 8:30 a.m. ET; no CPI, payrolls, FOMC decision, or jobless-claims release was identified for today.[6][8]
+- **Fed events:** Vice Chair for Supervision Michelle Bowman had scheduled appearances at 7:00 a.m. and 10:00 a.m. ET, and New York Fed President John Williams was scheduled to speak at 1:15 p.m. ET.[1][6]
+- **Asia:** Asian equities moved lower, with MSCI’s Asia-Pacific ex-Japan index down about 2% amid weakness in technology shares.[10]
+- **Europe:** European markets were lower in early trading, with Euro Stoxx 50 futures down 0.6%, DAX futures down 0.7%, and FTSE futures down 0.4%.[10]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY faces macro pressure from firm November inflation and a hawkish Federal Reserve stance, alongside continued weakness in technology and AI-related shares tied to funding concerns.[1][3] It recovered modestly on December 11 as technology shares stabilized, but rate expectations and AI-sector volatility remain the key near-term price drivers.[4]
-- **QQQ** (regime: `unknown`): QQQ’s key near-term headwind is the Federal Reserve’s 25-basis-point rate hike to 4.00%–4.25% and hawkish guidance, which pressured growth and technology stocks; QQQ fell 2.11% over the week.[2] AI-infrastructure funding concerns also triggered a sharp technology selloff, while Nasdaq-100 rebalancing additions—including Anthropic—are scheduled for December 21 and may create index-related flows.[1][4]
-- **TLT** (regime: `unknown`): TLT rose 1.58% during the week to close at $81.78 as renewed equity outflows and AI-related risk concerns increased demand for long-duration Treasuries.[1] The key near-term counterweight is elevated long-term yields and expectations for a Fed rate hike to 4.00%–4.25%, which could pressure TLT’s price today.[2][4]
-- **GLD** (regime: `unknown`): GLD’s most relevant near-term driver is a hawkish macro backdrop: persistent U.S. inflation is reinforcing expectations for further Fed tightening, supporting the dollar and weighing on gold.[2][7] ETF holdings also fell by a modest 0.569 tonnes to 1,033.864 tonnes, indicating a small outflow, while GLD closed at $338.14 on Dec. 10 with a -0.06% premium/discount.[1][2]
+- **SPY** (regime: `unknown`): SPY faces pressure from renewed AI-infrastructure funding concerns: chipmakers fell about 3.1% after a data-center project was paused, while Nvidia’s reported governance and regulatory issues add risk to the ETF’s large technology weighting.[1][3] Markets are also focused on the upcoming PPI inflation reading, with expectations for a restrictive Federal Reserve stance and possible further rate increases weighing on equity valuations.[2][5][9]
+- **QQQ** (regime: `unknown`): QQQ faces a mixed session: the Nasdaq-100 is in a pronounced downtrend, while AI-related momentum and resilient large-cap technology holdings provide some support amid broad market weakness and Federal Reserve policy uncertainty.[1][5] The Nasdaq-100’s December rebalance, including new constituents and CoreWeave’s removal, may create short-term index-tracking flows; reports also flag a potential large ETF-demand effect from Anthropic’s inclusion.[2][8]
+- **TLT** (regime: `unknown`): TLT’s main price drivers today are Tuesday’s U.S. PPI release and expectations for further Fed rate hikes in 2027; hotter inflation or higher long-term yields would pressure the long-duration Treasury ETF.[1][2] TLT rose about 0.7% on Dec. 14 as Treasury demand increased amid equity-market weakness, while recent inflows provide a supportive ETF-specific backdrop.[5][7]
+- **GLD** (regime: `unknown`): GLD faces pressure from a stronger U.S. dollar and expectations of additional Federal Reserve rate hikes; spot gold was roughly flat after falling nearly 2% in the prior session. Investors are awaiting today’s U.S. inflation/PPI data, which could drive rates, the dollar, and GLD during the session.[2][8]
 
 ### Risk Flags
-- **Today, Saturday, Dec. 12:** U.S. exchanges are closed; no scheduled market session events.
-- **Dec. 14:** Oracle reports fiscal Q2 earnings after the close, creating a potential large-cap technology volatility catalyst.[1][2]
-- **Dec. 15:** The Producer Price Index is scheduled, alongside an FOMC-related release listed on the economic calendar.[4]
-- **Dec. 16:** Retail sales and industrial-production data are scheduled, with another FOMC-related release.[4]
-- **Dec. 17:** Micron reports earnings, while weekly jobless claims and housing data are scheduled; geopolitical risk remains elevated amid developments involving Iran, Ukraine, and a potential U.S. government shutdown.[1][4][5]
+- **Today, Dec. 15:** U.S. PPI and core PPI are scheduled for release at 8:30 a.m. ET, alongside the Empire State Manufacturing Index.[3]
+- **Today:** Federal Reserve officials, including Michelle Bowman and John Williams, are scheduled to speak; Bowman also has congressional testimony on bank-regulation oversight.[1][3]
+- **This week:** Major earnings include Micron, Accenture, General Mills, Cintas, CarMax, Nike, Carnival, and Darden; Micron and Nike may be particularly relevant to semiconductor and consumer-equity volatility.[4][5]
+- **Geopolitical risk:** Reports flag ongoing China semiconductor self-sufficiency concerns and Middle East-related oil-price developments as market risks.[9]
+- **FOMC:** No rate decision is scheduled this week; the December 8–9 meeting has passed, with the next listed decision on Dec. 29.[1][9]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
