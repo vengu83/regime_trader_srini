@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-16 08:59 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-16 21:19 UTC via Perplexity sonar-pro_
 
 ## 2026-12-16 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 and Nasdaq futures are higher in available pre-market snapshots; one report showed S&P +0.5% and Nasdaq +0.8%, while later readings were higher, so the exact move varies by snapshot time.[6][8]
-- **US data:** Industrial production and capacity utilization are scheduled for 9:15 a.m. ET; the available calendar does not list CPI, payrolls, PPI, or jobless claims today.[1]
-- **Fed:** Governor Lisa Cook is scheduled to speak at 2:15 p.m. ET on financial-stability analysis.[1]
-- **Asia:** Asian stocks fell, with Nikkei 225, Hang Seng, and CSI 300 down roughly 0.2%–0.9% in one overnight summary.[4][7]
-- **Europe:** European stock futures were down about 0.5%; the Stoxx Europe 600 was reported down 1.2% in the regional market summary.[4][7]
+- **U.S. futures:** S&P 500 futures were up about 0.6–0.8%, while Nasdaq-100 futures were up roughly 1.1% in pre-market trading.[1][3]
+- **Economic data:** Markets were awaiting U.S. economic data, but the available reports do not identify which releases are scheduled today.[4]
+- **Fed commentary:** The available reports mention attention to the Fed’s policy path but do not identify any Fed speakers or events scheduled for today.[4][7]
+- **Asia:** Asian stocks rebounded from an eight-month low; Japan’s Nikkei closed 0.3% lower after paring losses.[5][6]
+- **Europe:** European equities were lower in early trading, with the Stoxx Europe 600 down 0.6% and Germany’s DAX and France’s CAC 40 also falling.[3][6]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY fell 1.27% to $688.57 at the Dec. 15 close, with the S&P 500 pressured by hawkish Fed signals suggesting further tightening may be needed next year.[2][5] Lowered 2027 S&P 500 targets from major banks and declining odds of a positive full-year index return added to the cautious backdrop; no ETF-specific catalyst was evident in the available reports.[3][8]
-- **QQQ** (regime: `unknown`): Sticky-inflation concerns and the prospect of higher interest rates pressured QQQ: it fell about 0.8% in Tuesday’s session, alongside declines in tech and semiconductor ETFs.[2][6] Oracle’s strong earnings and cloud-contract news offered a partial counterpoint, but did not prevent the broader market selloff.[2]
-- **TLT** (regime: `unknown`): Fed officials’ hawkish comments—including warnings that inflation remains too high and further rate hikes may be needed—could pressure long-term Treasury prices and weigh on TLT today[3][5]. The curve is nearing inversion again, while recent Treasury trading has been mixed, leaving long-end yields and rate expectations as the main near-term drivers[1][4].
-- **GLD** (regime: `unknown`): GLD faces a near-term headwind as gold slipped about 0.5% on December 16, with a firm dollar near a 21-month high and expectations of further Fed rate hikes weighing on non-yielding bullion[13]. GLD-specific holdings were unchanged on December 15 after a 5.12-tonne outflow the previous day, while the fund was down 3.70 tonnes month-to-date[11].
+- **SPY** (regime: `unknown`): SPY was down 1.3% Tuesday to its lowest close since April, pressured by Nvidia’s 3.6% drop and renewed Fed rate-hike concerns; it was up about 0.6% before the open Wednesday as chip stocks rallied ahead of retail-sales data.[2][5] Separately, SPY recorded $11.44 billion in weekly outflows through Dec. 11, while today’s retail-sales report is a key near-term macro catalyst.[6][7]
+- **QQQ** (regime: `unknown`): QQQ rose about 1.2% intraday after Tuesday’s tech-led selloff, with chipmakers including AMD, Micron and Nvidia among the morning’s gainers; stronger-than-expected core retail sales also supported the rebound.[1][3] The move reflects a recovery in technology and semiconductor shares, though reports noted continued concerns about inflation, Fed rate hikes and AI investment risks.[1][4]
+- **TLT** (regime: `unknown`): Long-duration Treasuries faced pressure from renewed concern about Fed tightening: reports said investors were weighing possible 2027 rate hikes, while a Fed official warned inflation remains too high.[4][10] TLT was down about 0.8% on Dec. 16, and the 2s10s spread nearing inversion plus renewed political pressure for rate cuts kept the long-end rate outlook in focus.[3][5]
+- **GLD** (regime: `unknown`): GLD faced a bearish macro headwind today: gold fell more than 2% to a two-week low as a stronger U.S. dollar, rising Treasury yields, and hawkish Fed signals weighed on non-yielding bullion; other precious metals also weakened[2]. GLD closed at $335.07, down 1.20% from the prior session[10].
 
 ### Risk Flags
-- Jabil reports before the open and Lennar after the close today, December 16; neither is among the largest S&P 500 constituents by market value.[5]
-- A Federal Reserve official is scheduled to speak today, and the Fed calendar lists industrial production data for release today.[1][2]
-- The G20 summit in Miami is underway this week, with trade and geopolitical headlines flagged as potential market risks.[4][6]
-- No FOMC decision or CPI release is scheduled for today; the calendar lists the next CPI release on January 13 and the next FOMC meeting in January.[1][7]
+- **Dec. 16:** U.S. retail sales are scheduled for 8:30 a.m. ET, a potentially market-moving economic release.[5]
+- **Dec. 16:** Progressive, Jabil, and Lennar report earnings; Progressive is the largest of the listed reporters, while Lennar reports after the close.[2][6]
+- **Dec. 18:** Carnival and Darden Restaurants are among companies scheduled to report before the open.[10]
+- **FOMC:** No meeting is listed for this week; the next meeting is scheduled for Jan. 26–27, 2027.[5]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
