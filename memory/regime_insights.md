@@ -1,10 +1,10 @@
 # Regime Insights
 
-_Updated 2026-12-16 by End of Day Review_
+_Updated 2026-12-16 by Market Open Analysis_
 
 ## Current Regimes
 
-- **SPY**: bull | conf=71% | exposure=50% | hold_tech_filter
-- **QQQ**: crash | conf=74% | exposure=5% | defensive_crash
-- **TLT**: euphoria | conf=73% | exposure=60% | trim_euphoria
-- **GLD**: bear | conf=75% | exposure=22% | defensive_bear
+- **SPY**: euphoria | conf=54% | exposure=50% | hold_low_confidence
+- **QQQ**: bear | conf=45% | exposure=50% | hold_low_confidence
+- **TLT**: bull | conf=52% | exposure=50% | hold_low_confidence
+- **GLD**: bear | conf=75% | exposure=32% | defensive_bear
