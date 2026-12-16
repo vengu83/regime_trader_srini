@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-16 06:03 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-16 08:59 UTC via Perplexity sonar-pro_
 
 ## 2026-12-16 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were reported lower by 0.13% and Nasdaq futures by 0.19% in one overnight snapshot; later reports showed larger declines, so the exact move varied by timestamp.[6][8]
-- **U.S. economic data:** November retail sales were scheduled for 8:30 a.m. ET; the available calendar also lists core CPI and continuing jobless claims, but its entries are inconsistent, so those releases cannot be confirmed from the results.[5][7]
-- **Fed events:** Vice Chair for Supervision Michelle Bowman was scheduled to speak at 9:00 a.m. ET at the Yale CEO Summit.[1][4]
-- **Asia:** Regional shares fell; reported losses included Japan’s Nikkei (−1.23%) and Hong Kong’s Hang Seng (−1.12%), while broader Asia-Pacific shares were also reported lower.[2][8]
-- **Europe:** European equity futures were down more than 1% in one report; another snapshot put the FTSE 100 down 1.42% and DAX down 0.85% at the prior close.[3][8]
+- **US futures:** S&P 500 and Nasdaq futures are higher in available pre-market snapshots; one report showed S&P +0.5% and Nasdaq +0.8%, while later readings were higher, so the exact move varies by snapshot time.[6][8]
+- **US data:** Industrial production and capacity utilization are scheduled for 9:15 a.m. ET; the available calendar does not list CPI, payrolls, PPI, or jobless claims today.[1]
+- **Fed:** Governor Lisa Cook is scheduled to speak at 2:15 p.m. ET on financial-stability analysis.[1]
+- **Asia:** Asian stocks fell, with Nikkei 225, Hang Seng, and CSI 300 down roughly 0.2%–0.9% in one overnight summary.[4][7]
+- **Europe:** European stock futures were down about 0.5%; the Stoxx Europe 600 was reported down 1.2% in the regional market summary.[4][7]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY fell 1.27% on Dec. 15 amid rising Treasury yields and renewed concern about Fed policy; reports also pointed to a stronger dollar, adding pressure to equities.[1][8] Cooler November wholesale inflation was a counterpoint, but futures remained lower, leaving macro and rate expectations as the main near-term drivers.[2][6]
-- **QQQ** (regime: `unknown`): QQQ closed down 0.86% on Dec. 15 as investors reassessed higher-rate risks amid sticky inflation data, with technology and semiconductor weakness weighing on the Nasdaq-100.[7][9] A December Nasdaq-100 rebalance is also underway, while reports of a possible Anthropic inclusion remain unconfirmed.[1][3]
-- **TLT** (regime: `unknown`): Hawkish Fed commentary—including Minneapolis Fed President Neel Kashkari’s warning that inflation remains too high and further rate hikes may come in 2027—could pressure TLT by keeping long-term yields elevated[2][5]. Treasuries edged higher as investors weighed the rate outlook, while TLT was nearly flat at $82.33 at Tuesday’s close; that modest bond support may offset some rate-hike concerns[3][4].
-- **GLD** (regime: `unknown`): A stronger U.S. dollar and expectations of further Federal Reserve rate increases are weighing on gold, a headwind for GLD; reports say gold has retreated after the Fed’s rate decision, with markets pricing in a high chance of another January hike.[9] GLD’s holdings were reported unchanged at 1,028.74 tonnes on Dec. 15, while the fund had risen 1.12% that day amid a broader equity-market selloff.[3][5]
+- **SPY** (regime: `unknown`): SPY fell 1.27% to $688.57 at the Dec. 15 close, with the S&P 500 pressured by hawkish Fed signals suggesting further tightening may be needed next year.[2][5] Lowered 2027 S&P 500 targets from major banks and declining odds of a positive full-year index return added to the cautious backdrop; no ETF-specific catalyst was evident in the available reports.[3][8]
+- **QQQ** (regime: `unknown`): Sticky-inflation concerns and the prospect of higher interest rates pressured QQQ: it fell about 0.8% in Tuesday’s session, alongside declines in tech and semiconductor ETFs.[2][6] Oracle’s strong earnings and cloud-contract news offered a partial counterpoint, but did not prevent the broader market selloff.[2]
+- **TLT** (regime: `unknown`): Fed officials’ hawkish comments—including warnings that inflation remains too high and further rate hikes may be needed—could pressure long-term Treasury prices and weigh on TLT today[3][5]. The curve is nearing inversion again, while recent Treasury trading has been mixed, leaving long-end yields and rate expectations as the main near-term drivers[1][4].
+- **GLD** (regime: `unknown`): GLD faces a near-term headwind as gold slipped about 0.5% on December 16, with a firm dollar near a 21-month high and expectations of further Fed rate hikes weighing on non-yielding bullion[13]. GLD-specific holdings were unchanged on December 15 after a 5.12-tonne outflow the previous day, while the fund was down 3.70 tonnes month-to-date[11].
 
 ### Risk Flags
-- U.S. retail sales are scheduled for Wednesday, Dec. 16, at 8:30 a.m. ET, a potentially market-moving consumption readout.[4]
-- Industrial production is scheduled for 9:15 a.m. ET Wednesday; Fed official John Williams is also scheduled to speak at 1:15 p.m. ET.[1][4]
-- The G20 summit and bilateral meetings this week carry trade and geopolitical headline risk amid ongoing conflicts in the Middle East and Eastern Europe.[2]
-- Earnings include Progressive and Jabil on Wednesday; Lennar is also listed among the week’s reports, though it is not a major broad-index constituent.[5][9]
+- Jabil reports before the open and Lennar after the close today, December 16; neither is among the largest S&P 500 constituents by market value.[5]
+- A Federal Reserve official is scheduled to speak today, and the Fed calendar lists industrial production data for release today.[1][2]
+- The G20 summit in Miami is underway this week, with trade and geopolitical headlines flagged as potential market risks.[4][6]
+- No FOMC decision or CPI release is scheduled for today; the calendar lists the next CPI release on January 13 and the next FOMC meeting in January.[1][7]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
