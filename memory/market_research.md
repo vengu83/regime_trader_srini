@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-17 01:07 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-17 18:00 UTC via Perplexity sonar-pro_
 
 ## 2026-12-17 Pre-Market Research
 
 ### Macro Context
-- **US futures:** Current pre-market S&P 500 and Nasdaq futures direction is not established by the available sources.
-- **US data:** Initial and continuing jobless claims, the Philadelphia Fed manufacturing index, housing starts, building permits, and import/export price indexes are scheduled for 8:30 a.m. ET; pending home sales are scheduled for 10:00 a.m. ET.[2][4][5]
-- **Fed:** No Fed speaker or commentary event is identified in the available results.
-- **Asia:** The latest reported session was mixed: Japan’s Nikkei fell 0.28%, India’s market dropped 1.10%, and New Zealand’s NZX 50 slipped 0.19%.[3]
-- **Europe:** The latest report showed the FTSE 100 down 1.02%, with European markets generally under pressure.[3]
+- **U.S. futures:** S&P 500 futures were up about 1.1% and Nasdaq 100 futures about 1.6% at 8:31 a.m. ET, pointing higher before the open[6].
+- **Economic releases:** The available reports mention economic data due today but don’t specify the releases or times[5].
+- **Fed events:** The available results don’t identify any Fed speakers or scheduled Fed commentary today.
+- **Asia:** Japan’s Nikkei rose about 3%; Hong Kong’s Hang Seng slipped 0.4%, leaving regional trading mixed[10].
+- **Europe:** European equities were higher, with the FTSE up 0.9%, France’s index up 0.8%, and Germany’s up 1.4% in one midday snapshot[10].
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY-specific pressure includes reports of roughly $11.4 billion in outflows from SPY last week, while its largest technology and AI-related holdings have weighed on performance; the fund was reported down 6.4% over 30 days.[3][6] A rebound in chip stocks and technology shares helped lift the S&P 500 in the latest session, but weaker-than-expected industrial production and manufacturing PMI readings are potential macro headwinds today.[4][5]
-- **QQQ** (regime: `unknown`): QQQ rose 1.98% on Dec. 16 as technology stocks rebounded after Tuesday’s selloff; a stronger-than-expected core retail-sales reading also supported risk appetite, though higher-rate concerns remain a potential headwind.[2][3][4] The ETF also recorded an estimated $1.7 billion weekly inflow, while reports of renewed strength in megacap tech and chip stocks may influence trading today.[8][9]
-- **TLT** (regime: `unknown`): TLT fell 0.84% to $81.64 on Dec. 16, with reports that Fed officials see further tightening in 2027 and inflation remains too high—hawkish rate expectations can pressure long-duration Treasury prices.[4][5][7] Treasury demand and a roughly 2.9% gain over the past month offer a counterpoint, but no ETF-specific development stood out in the available headlines.[1][8]
-- **GLD** (regime: `unknown`): GLD fell about 1.2% on Dec. 16, extending pressure as a stronger U.S. dollar and elevated interest rates weighed on non-yielding gold; available coverage did not identify a clear ETF-specific catalyst.[2][6][9] A counterpoint: BTIG sees a possible rebound toward $365–$370, though it also described the broader precious-metals trend as bearish.[3]
+- **SPY** (regime: `unknown`): SPY is sharply higher today, with reports citing a chip-led rebound and optimism around AI supply deals and Micron earnings; futures had signaled a strong open after Wednesday’s rally[1][2]. The Bank of England’s unexpected decision to hold rates and a resilient U.S. labor-market reading supported risk appetite, while elevated Treasury yields and mixed manufacturing data remain potential headwinds[1][2].
+- **QQQ** (regime: `unknown`): QQQ is sharply higher today, up about 3% in morning trading, as technology and semiconductor shares extend the prior session’s rally[1]. Key catalysts include strong preliminary results from Super Micro, reports of Anthropic arranging roughly $17 billion in financing for Nvidia chips, and easing chip-export concerns; these developments are lifting several major QQQ holdings[1][6].
+- **TLT** (regime: `unknown`): Treasury yields rose on Thursday, with the 30-year yield reaching 5.34%, weighing on long-duration bonds; TLT was down about 0.6% to 0.8% in early reports, with later quotes showing a steeper intraday decline.[1][3][5] A reported roughly $667 million weekly inflow into TLT is a countervailing ETF-specific demand signal, though it has not offset the day’s yield-driven pressure.[4]
+- **GLD** (regime: `unknown`): GLD is up about 1.3% intraday as gold rebounds from a two-week low on bargain buying, though traders are pricing in a high probability of a January Fed rate hike—a macro headwind for non-yielding gold.[8][10] The softer dollar is providing support, while today’s Bank of England and ECB rate decisions could move currencies and gold.[2]
 
 ### Risk Flags
-- U.S. data today include weekly jobless claims, housing starts and building permits, and the Philadelphia Fed manufacturing index, mostly at 8:30 a.m. ET; pending home sales are due at 10:00 a.m. ET.[6][10]
-- Six S&P 500 companies report today: Accenture, Cintas, General Mills, and FactSet before the open; Micron and Nike after the close.[2]
-- The Bank of England and European Central Bank have rate decisions scheduled today, which may affect global risk sentiment.[3]
-- No U.S. CPI release or FOMC decision is identified in the available calendar results for today; recent reporting describes elevated inflation and a tighter Fed stance as broader market risks.[3][6]
+- **Earnings today:** Micron reports after the close, alongside Nike; Accenture, Cintas, General Mills, and FactSet report before the open.[2]
+- **Friday, Dec. 18:** The University of Michigan’s final December consumer-sentiment and inflation-expectations readings are scheduled; both are listed as medium-impact events.[7]
+- **Federal Reserve:** No FOMC decision is scheduled today or this week; the Fed’s December calendar lists the next meeting for Dec. 8–9 and its minutes for Dec. 30.[1]
+- **Risk flag:** Reports describe ongoing China-related semiconductor concerns and Middle East oil-market developments, though they do not identify a specific scheduled geopolitical event today.[6]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
