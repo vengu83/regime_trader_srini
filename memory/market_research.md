@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-17 23:07 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-18 17:48 UTC via Perplexity sonar-pro_
 
-## 2026-12-17 Pre-Market Research
+## 2026-12-18 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were up about 1.1% and Nasdaq-100 futures about 1.6%–1.9% in premarket trading; reported levels varied by timestamp.[3][8]
-- **Economic releases:** The available calendar and market reports do not identify a scheduled U.S. CPI, jobs report, FOMC decision, PPI, or jobless-claims release today.
-- **Fed commentary:** The available Federal Reserve calendar does not confirm a Fed speaker event for Dec. 17; its listed entries include speeches on Dec. 16.[1]
-- **Asia:** Markets were broadly higher overnight, led by Japan’s Nikkei (+3.0%) and South Korea’s Kospi (+2.3%), while Hong Kong and Shanghai ended slightly lower.[7][10]
-- **Europe:** European shares were higher, with the STOXX Europe 600 up 0.7% and Germany’s DAX up 1.0% in early trading.[7]
+- **U.S. futures:** S&P 500 and Nasdaq futures are lower, down roughly 0.2% and 0.5%, respectively, in early pre-market reports[1][8].
+- **U.S. economic releases:** The available reports do not identify any scheduled U.S. economic data releases for today.
+- **Fed events:** The available reports do not identify any Fed commentary or scheduled Fed speaker events today.
+- **Asia:** Asian stocks were mixed; Japan’s Nikkei rose more than 1%, while Hong Kong’s Hang Seng gained about 0.6% and South Korea’s Kospi was near unchanged[5][7].
+- **Europe:** European shares were modestly higher in early trading, with the STOXX 600 up 0.13%[3][5].
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY’s strongest near-term price driver is a broad, chip-led rally: Nvidia and other semiconductor stocks surged, lifting technology and all 11 S&P 500 sector funds; SPY rose 3.3% on Dec. 17[2][7]. The available reports also cite optimism around U.S.–China chip exports and a Micron–Apple memory-chip deal, while elevated Treasury yields and mixed manufacturing data were potential offsets[1].
-- **QQQ** (regime: `unknown`): QQQ surged about 4.5% on Dec. 17 as technology and semiconductor shares rallied, with Nvidia up 12% and broad gains across major tech stocks lifting the Nasdaq-100 ETF[1][5]. Chip optimism—including easing export concerns and Micron-related news—helped drive the move; the session’s rally also coincided with jobless claims reported at a 57-year low[2][9].
-- **TLT** (regime: `unknown`): TLT fell about 1.3% today as Treasury yields rose: the 2-year reached 4.75% and the 30-year 5.34%, pressuring long-duration bonds[1][7]. Higher yields drove the move; reports also noted a roughly $667 million weekly inflow into TLT, but that did not prevent the session’s decline[9].
-- **GLD** (regime: `unknown`): GLD-specific holdings were unchanged at 1,028.74 tonnes, while shares rebounded about 1% premarket; gold’s recent weakness has been tied to expectations of another Fed rate hike, though a softer dollar supported today’s bounce.[2][5][6] Upcoming Bank of England and ECB rate decisions could move currencies and add volatility to gold and GLD.[2]
+- **SPY** (regime: `unknown`): SPY faces mixed signals today: after a strong chip-led rally, shares were down about 0.3% near the open as Micron’s weaker demand outlook offset its earnings beat, weighing on semiconductor sentiment[3][7]. Broadcom and Nvidia had helped drive the prior session’s rally, while year-end positioning and options expiration may amplify market swings[1][4].
+- **QQQ** (regime: `unknown`): QQQ had rallied sharply—up 5.5% over five sessions—on a technology and AI-chip rebound, but was near flat early Friday as rising Treasury yields and a roughly 8% drop in Micron weighed on sentiment; gains in other mega-cap technology stocks partly offset Micron’s decline.[5][6][8][10] Improving consumer sentiment and reports of strong AI investment offered support, while the yield pressure remained a headwind for growth-stock valuations.[9][10]
+- **TLT** (regime: `unknown`): TLT is under pressure as long-term Treasury yields climb amid a hawkish rate outlook and rising oil prices; the fund was down about 0.3% intraday, following a sharper decline in the prior session.[4][5][8] The ETF also declared its routine monthly distribution of $0.3256 per share, with the ex-dividend date on Dec. 18 and payment scheduled for Dec. 23.[2]
+- **GLD** (regime: `unknown`): GLD is down about 1.3% today as gold weakens amid a stronger U.S. dollar and rising rate concerns; markets are pricing an 85% chance of a Fed rate hike in January, a headwind for non-yielding bullion.[1][8] Recent volatility in technology stocks and reported gold-ETF outflows have also raised liquidity-related selling pressure.[5]
 
 ### Risk Flags
-- **Dec. 17:** Housing starts and the Philadelphia Fed Manufacturing Index are scheduled for 8:30 a.m. ET.[9]
-- **Dec. 17:** Micron reports after the close; Accenture, Cintas, General Mills, and CarMax report before the open.[1][3][9]
-- **Dec. 17:** The Fed calendar lists a Senior Credit Officer Opinion Survey release at 2:00 p.m. ET, but no FOMC decision is shown for today.[2]
-- **Dec. 18:** Carnival and Darden Restaurants are scheduled to report earnings.[3][5]
+- **Quarterly options expiration** is scheduled today, typically bringing heavier trading volume and potential intraday volatility.[7][8]
+- **U.S. economic releases** today include the Q3 current account, November Leading Economic Index, and final December University of Michigan sentiment and inflation expectations.[6][8]
+- **Earnings:** Darden Restaurants and Carnival report today; this week also includes Oracle, Micron, Nike, and Lennar.[4][5]
+- **Risk flag:** Reports indicate renewed Middle East shipping tensions and a Bank of Japan rate hike are contributing to global market uncertainty.[7][8]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
