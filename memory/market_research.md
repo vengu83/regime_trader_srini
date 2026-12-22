@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-22 19:33 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-22 23:58 UTC via Perplexity sonar-pro_
 
 ## 2026-12-22 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were down about 0.3% and Nasdaq 100 futures about 1.2% in the latest reported pre-market snapshot[3][4].
-- **Economic data:** The available calendar coverage highlights a consumer report but does not identify its release time or confirm other scheduled U.S. data releases today[6].
-- **Fed:** The available reports do not identify a Fed speaker or Fed event scheduled for today.
-- **Asia:** Asian equities were mostly lower; Japan’s Nikkei fell, while South Korea’s Kospi and semiconductor shares also weakened[1][7].
-- **Europe:** European shares were higher, with the Stoxx 600 up about 0.5% and the DAX and CAC 40 each up about 0.7% in one morning snapshot[10].
+- **U.S. futures:** S&P 500 futures were down about 0.3%, while Nasdaq-100 futures were down roughly 1.0%–1.25% in pre-market trading.[1][3]
+- **Economic data:** The available market reports do not identify a scheduled U.S. economic-data release for today.
+- **Fed:** The available reports do not identify a Fed speaker event or scheduled Fed commentary today.
+- **Asia:** Asian shares weakened or were mixed, with chip-export restrictions weighing on technology stocks.[2][4]
+- **Europe:** Early trading was cautiously higher, with Euro Stoxx 50 futures up 0.3% and DAX futures up 0.4%.[2]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY is down about 0.6% today, with semiconductor and AI-linked shares under pressure after Congress passed advanced-chip export-control legislation, raising trade-policy concerns for the sector.[1][2][3] Higher Treasury yields and hawkish rate expectations add to the macro headwinds; no major U.S. economic report is scheduled today.[1][4]
-- **QQQ** (regime: `unknown`): QQQ is under pressure today: the House passage of tougher U.S. advanced-chip export controls is weighing on semiconductor and AI-linked shares, while the Nasdaq is also lower. QQQ was down about 1.5% intraday and had slipped below its 50-day average; Treasury yields and consumer-confidence data are additional macro factors to watch.[2][5][9]
-- **TLT** (regime: `unknown`): TLT faces a negative rate backdrop: long-term Treasury yields have risen amid persistent inflation and higher energy prices, with the 10-year yield above 5%; TLT fell 2.47% over the five sessions through Dec. 21.[2][6] Offsetting that pressure, TLT saw about $667 million in weekly inflows, while reports of sliding 30-year yields may support the fund; shares were down roughly 0.1% intraday on Dec. 22.[4][9][3]
-- **GLD** (regime: `unknown`): GLD was indicated about 1% lower premarket, as rising Treasury yields and expectations of further Fed rate hikes weighed on gold; Wednesday’s PCE inflation report is the next key macro catalyst for rate expectations[1]. ETF flows offered a counterpoint: GLD retained most of a large recent bullion addition, despite a small subsequent holdings decline[3][4].
+- **SPY** (regime: `unknown`): SPY fell 0.38% today as losses in Nvidia, Broadcom and AMD—after Congress passed a bill curbing chip exports to China—offset gains across most other S&P 500 stocks; those three companies accounted for roughly the ETF’s entire decline.[3] Separately, SPY recorded $5.5 billion in weekly outflows through Dec. 18 even as its price rose 3.13% that week.[1]
+- **QQQ** (regime: `unknown`): QQQ fell 1.30% to close at $669.19 as chipmakers sold off after the House passed a package of stricter U.S. chip-export controls, a headwind for the Nasdaq-100’s technology exposure[1][3]. The tech-sector fund XLK dropped 2.3%, reinforcing the sector pressure on QQQ[3].
+- **TLT** (regime: `unknown`): TLT’s main price driver is the recent rise in long-term yields: a report attributes the move to higher energy prices and persistent inflation, while warning that further rate increases could pressure long-duration bonds[4]. Offsetting that, TLT has seen roughly $667 million in weekly inflows, though its shares were down about 0.13% on Dec. 22[7][6].
+- **GLD** (regime: `unknown`): GLD faced pressure from falling gold prices as higher Treasury and real yields and expectations of further Federal Reserve rate increases outweighed support from a softer dollar; markets were also focused on Wednesday’s U.S. inflation report.[1][2] ETF flows offered a partial counterpoint: GLD recorded a large inflow on Dec. 21, then reversed a small portion on Monday.[1][3]
 
 ### Risk Flags
-- Today, Tuesday, Dec. 22, the U.S. calendar includes December consumer confidence at 10 a.m. ET, a moderate data risk rather than a major inflation or Fed event.[8]
-- Paychex and KB Home are scheduled to report earnings today; neither appears among the largest index constituents.[8]
-- The next major inflation release is CPI on Jan. 13, and the next FOMC decision is Jan. 27, so neither is scheduled this week.[1]
-- No major risk events scheduled.
+- The FOMC is not meeting this week; its December meeting was December 8–9, and the next scheduled release is the meeting minutes on December 30.[1][2]
+- The Federal Reserve’s December calendar says scheduled daily and weekly statistical releases are deferred to Monday, December 28; the next CPI report is January 13, 2027.[2][4]
+- Consumer confidence is scheduled for today, December 22, and November PCE inflation is due Wednesday, December 23, a notable data release for markets.[6]
+- Paychex and KB Home are listed for earnings today; no S&P 500 company was reported to have released earnings after the close on December 22.[3][6]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
