@@ -1,27 +1,26 @@
 # Market Research
-_Generated: 2026-12-22 01:54 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-22 19:33 UTC via Perplexity sonar-pro_
 
 ## 2026-12-22 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were slightly lower and Nasdaq futures down about 0.1% in pre-market trading[4].
-- **Economic releases:** The calendar lists U.S. Consumer Confidence at 10:00 a.m. ET; the Federal Reserve says its scheduled daily and weekly statistical releases are deferred to Dec. 28[6][10].
-- **Fed events:** The Fed’s December calendar lists a 11:00 a.m. ET panel with Vice Chair for Supervision Michelle Bowman; no other Dec. 22 speaker event is confirmed in the available calendar excerpt[10].
-- **Asia:** Asian shares weakened amid renewed concerns about AI-related trade; reported moves were small in thin holiday trading[4].
-- **Europe:** Early trading was cautiously positive, with Euro Stoxx 50 futures up about 0.3% and DAX futures up about 0.4%[4].
+- **U.S. futures:** S&P 500 futures were down about 0.3% and Nasdaq 100 futures about 1.2% in the latest reported pre-market snapshot[3][4].
+- **Economic data:** The available calendar coverage highlights a consumer report but does not identify its release time or confirm other scheduled U.S. data releases today[6].
+- **Fed:** The available reports do not identify a Fed speaker or Fed event scheduled for today.
+- **Asia:** Asian equities were mostly lower; Japan’s Nikkei fell, while South Korea’s Kospi and semiconductor shares also weakened[1][7].
+- **Europe:** European shares were higher, with the Stoxx 600 up about 0.5% and the DAX and CAC 40 each up about 0.7% in one morning snapshot[10].
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY gained about 0.6% on Monday, with big tech providing support, while investors looked ahead to inflation data that could move Treasury yields and shape expectations for Federal Reserve policy today.[5][3] SPY’s $2.3365 dividend declaration is ETF-specific, but the available reports do not indicate it is a major price catalyst.[1]
-- **QQQ** (regime: `unknown`): QQQ’s Nasdaq-100 holdings are changing after the index’s December reconstitution: five companies entered and five exited, including Kimberly-Clark, whose expected weight is small at about 0.25%[1][7]. Monday’s broad-market gains and renewed AI-rally coverage offered support, but QQQ finished roughly flat, while reports flagged AI-related risks and Treasury yields above 5% as potential headwinds[6][8][2].
-- **TLT** (regime: `unknown`): TLT fell 1.76% last week as markets repriced expectations toward further rate hikes, pressuring long-duration Treasuries; on Monday, Treasury yields wavered as investors weighed possible 2027 Fed hikes.[3][9] Offsetting that pressure, TLT saw stronger quarterly inflows while the 30-year yield slid, though continued heavy Treasury issuance remains a risk for long-term bond prices.[1]
-- **GLD** (regime: `unknown`): A firmer U.S. dollar and Treasury yields above 5% have pressured gold, while markets await U.S. PCE inflation data; GLD fell 0.81% on Dec. 21 to $331.29.[3][4] A sharp one-day purchase by the world’s largest gold ETF offered some countervailing support, but recent gold prices had still declined for a second consecutive week.[1]
+- **SPY** (regime: `unknown`): SPY is down about 0.6% today, with semiconductor and AI-linked shares under pressure after Congress passed advanced-chip export-control legislation, raising trade-policy concerns for the sector.[1][2][3] Higher Treasury yields and hawkish rate expectations add to the macro headwinds; no major U.S. economic report is scheduled today.[1][4]
+- **QQQ** (regime: `unknown`): QQQ is under pressure today: the House passage of tougher U.S. advanced-chip export controls is weighing on semiconductor and AI-linked shares, while the Nasdaq is also lower. QQQ was down about 1.5% intraday and had slipped below its 50-day average; Treasury yields and consumer-confidence data are additional macro factors to watch.[2][5][9]
+- **TLT** (regime: `unknown`): TLT faces a negative rate backdrop: long-term Treasury yields have risen amid persistent inflation and higher energy prices, with the 10-year yield above 5%; TLT fell 2.47% over the five sessions through Dec. 21.[2][6] Offsetting that pressure, TLT saw about $667 million in weekly inflows, while reports of sliding 30-year yields may support the fund; shares were down roughly 0.1% intraday on Dec. 22.[4][9][3]
+- **GLD** (regime: `unknown`): GLD was indicated about 1% lower premarket, as rising Treasury yields and expectations of further Fed rate hikes weighed on gold; Wednesday’s PCE inflation report is the next key macro catalyst for rate expectations[1]. ETF flows offered a counterpoint: GLD retained most of a large recent bullion addition, despite a small subsequent holdings decline[3][4].
 
 ### Risk Flags
-- **Today, Tue Dec 22:** Conference Board U.S. consumer confidence is scheduled for 10:00 a.m. ET.[3]
-- **Today:** Paychex reports before the open; it is a notable scheduled earnings event, though not a major index constituent.[5][6]
-- **Wed, Dec 23:** November PCE inflation and personal-spending data are expected; these are potential market-moving releases.[7]
-- **This week:** Reports describe ongoing attacks disrupting shipping around the Strait of Hormuz, a geopolitical and oil-market risk flag.[3]
-- **Calendar caveat:** Available results conflict on whether additional U.S. releases are scheduled this week, so no further major events are confirmed here.[1][3][7]
+- Today, Tuesday, Dec. 22, the U.S. calendar includes December consumer confidence at 10 a.m. ET, a moderate data risk rather than a major inflation or Fed event.[8]
+- Paychex and KB Home are scheduled to report earnings today; neither appears among the largest index constituents.[8]
+- The next major inflation release is CPI on Jan. 13, and the next FOMC decision is Jan. 27, so neither is scheduled this week.[1]
+- No major risk events scheduled.
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
