@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-22 23:58 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-23 19:13 UTC via Perplexity sonar-pro_
 
-## 2026-12-22 Pre-Market Research
+## 2026-12-23 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were down about 0.3%, while Nasdaq-100 futures were down roughly 1.0%–1.25% in pre-market trading.[1][3]
-- **Economic data:** The available market reports do not identify a scheduled U.S. economic-data release for today.
-- **Fed:** The available reports do not identify a Fed speaker event or scheduled Fed commentary today.
-- **Asia:** Asian shares weakened or were mixed, with chip-export restrictions weighing on technology stocks.[2][4]
-- **Europe:** Early trading was cautiously higher, with Euro Stoxx 50 futures up 0.3% and DAX futures up 0.4%.[2]
+- **US futures:** S&P 500 futures were modestly higher, about 0.1–0.2%; Nasdaq-100 futures were near flat, with reports ranging from slightly down to slightly up depending on the timestamp.[2][3][9]
+- **Economic data:** November PCE inflation was scheduled for release before the US market open; the available calendar results do not confirm other major US releases today.[7][9]
+- **Fed:** No Fed speaker or commentary event is identified in the available results.
+- **Asia:** Trading was mixed: Taiwan’s Taiex fell 3.6%, Japan’s Nikkei lost 1.3%, Shanghai declined 0.7%, while Hong Kong’s Hang Seng gained 2.0% and South Korea’s Kospi rose 1.0%.[1]
+- **Europe:** European shares were higher in early trading; the STOXX 600 was up 0.57%, with Germany’s DAX also advancing.[1][8]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY fell 0.38% today as losses in Nvidia, Broadcom and AMD—after Congress passed a bill curbing chip exports to China—offset gains across most other S&P 500 stocks; those three companies accounted for roughly the ETF’s entire decline.[3] Separately, SPY recorded $5.5 billion in weekly outflows through Dec. 18 even as its price rose 3.13% that week.[1]
-- **QQQ** (regime: `unknown`): QQQ fell 1.30% to close at $669.19 as chipmakers sold off after the House passed a package of stricter U.S. chip-export controls, a headwind for the Nasdaq-100’s technology exposure[1][3]. The tech-sector fund XLK dropped 2.3%, reinforcing the sector pressure on QQQ[3].
-- **TLT** (regime: `unknown`): TLT’s main price driver is the recent rise in long-term yields: a report attributes the move to higher energy prices and persistent inflation, while warning that further rate increases could pressure long-duration bonds[4]. Offsetting that, TLT has seen roughly $667 million in weekly inflows, though its shares were down about 0.13% on Dec. 22[7][6].
-- **GLD** (regime: `unknown`): GLD faced pressure from falling gold prices as higher Treasury and real yields and expectations of further Federal Reserve rate increases outweighed support from a softer dollar; markets were also focused on Wednesday’s U.S. inflation report.[1][2] ETF flows offered a partial counterpoint: GLD recorded a large inflow on Dec. 21, then reversed a small portion on Monday.[1][3]
+- **SPY** (regime: `unknown`): SPY’s main near-term pressure is hotter-than-expected November PCE inflation, which could strengthen expectations for Fed rate hikes; chip stocks also sold off amid U.S. restrictions on advanced-chip exports to China.[1][4] SPY recovered from an early decline and was trading higher by early afternoon, while a reported 3.1% week-over-week rise in shares outstanding points to notable ETF inflows.[2][7]
+- **QQQ** (regime: `unknown`): QQQ faces pressure from U.S. chip-export restrictions, which have weighed on semiconductor shares and Nasdaq-100 futures; uncertainty around the rules remains a key technology-sector driver today.[1][4][10] Investors are also watching the day’s PCE inflation data for clues on rates, which can affect growth-heavy stocks; QQQ was down 0.17% at 9:35 a.m. ET.[1][3]
+- **TLT** (regime: `unknown`): TLT faces a rate headwind: the 10-year Treasury yield was around 5.03% on Wednesday, while TLT was down about 0.16% in afternoon trading; higher yields generally pressure long-duration Treasury prices.[4][5] November PCE inflation was reported at 3.8%, above forecasts, while Atlanta Fed business inflation expectations held at 2.5%—mixed inflation signals that may keep rate sensitivity in focus.[1][4]
+- **GLD** (regime: `unknown`): Gold’s main price driver today is macro: bullion fell below \$3,600 as stronger U.S. spending and growth data, alongside oil-driven inflation concerns, reinforced expectations of further Fed rate hikes—pressuring non-yielding gold and GLD.[1][6][7] A partial offset is that gold-backed ETFs have recorded net inflows so far in December, while GLD’s reported holdings were unchanged in the latest update.[7][8]
 
 ### Risk Flags
-- The FOMC is not meeting this week; its December meeting was December 8–9, and the next scheduled release is the meeting minutes on December 30.[1][2]
-- The Federal Reserve’s December calendar says scheduled daily and weekly statistical releases are deferred to Monday, December 28; the next CPI report is January 13, 2027.[2][4]
-- Consumer confidence is scheduled for today, December 22, and November PCE inflation is due Wednesday, December 23, a notable data release for markets.[6]
-- Paychex and KB Home are listed for earnings today; no S&P 500 company was reported to have released earnings after the close on December 22.[3][6]
+- **Today, Wed. Dec. 23:** The 8:30 a.m. ET release cluster includes November personal income and PCE inflation, Q3 GDP’s third estimate, and durable-goods orders—a notable scheduled volatility risk[3][5].
+- **Today:** November new-home sales are scheduled for 10:00 a.m. ET, another potentially market-moving housing release[3].
+- **Earnings:** No S&P 500 constituent reports are listed for Dec. 23; one S&P 500 company is listed for the Dec. 21–27 week, but the available result does not identify it[2][4].
+- **FOMC/geopolitical events:** No specific FOMC meeting or geopolitical event is identified in the available calendar results for this week.
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
