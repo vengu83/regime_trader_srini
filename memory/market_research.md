@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-23 19:13 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-23 23:52 UTC via Perplexity sonar-pro_
 
 ## 2026-12-23 Pre-Market Research
 
 ### Macro Context
-- **US futures:** S&P 500 futures were modestly higher, about 0.1–0.2%; Nasdaq-100 futures were near flat, with reports ranging from slightly down to slightly up depending on the timestamp.[2][3][9]
-- **Economic data:** November PCE inflation was scheduled for release before the US market open; the available calendar results do not confirm other major US releases today.[7][9]
-- **Fed:** No Fed speaker or commentary event is identified in the available results.
-- **Asia:** Trading was mixed: Taiwan’s Taiex fell 3.6%, Japan’s Nikkei lost 1.3%, Shanghai declined 0.7%, while Hong Kong’s Hang Seng gained 2.0% and South Korea’s Kospi rose 1.0%.[1]
-- **Europe:** European shares were higher in early trading; the STOXX 600 was up 0.57%, with Germany’s DAX also advancing.[1][8]
+- **U.S. futures:** S&P 500 futures were up about 0.1–0.2%, while Nasdaq 100 futures were roughly flat to slightly higher in early premarket trading.[1][2]
+- **Economic data:** The day’s scheduled major release was the U.S. PCE inflation report, including core PCE; the available reports do not identify CPI, NFP, PPI, or jobless claims releases today.[1][6]
+- **Fed:** The available reports do not identify a Fed speaker or Fed event scheduled for today.
+- **Asia:** Asian markets were mixed, with Taiwan sharply lower amid chip-export concerns; Japan’s Nikkei and China’s CSI 300 also declined, while Hong Kong edged higher.[2][6]
+- **Europe:** European equities were higher in early trading, with Germany’s DAX, France’s CAC 40, and Britain’s FTSE 100 all advancing.[7]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY’s main near-term pressure is hotter-than-expected November PCE inflation, which could strengthen expectations for Fed rate hikes; chip stocks also sold off amid U.S. restrictions on advanced-chip exports to China.[1][4] SPY recovered from an early decline and was trading higher by early afternoon, while a reported 3.1% week-over-week rise in shares outstanding points to notable ETF inflows.[2][7]
-- **QQQ** (regime: `unknown`): QQQ faces pressure from U.S. chip-export restrictions, which have weighed on semiconductor shares and Nasdaq-100 futures; uncertainty around the rules remains a key technology-sector driver today.[1][4][10] Investors are also watching the day’s PCE inflation data for clues on rates, which can affect growth-heavy stocks; QQQ was down 0.17% at 9:35 a.m. ET.[1][3]
-- **TLT** (regime: `unknown`): TLT faces a rate headwind: the 10-year Treasury yield was around 5.03% on Wednesday, while TLT was down about 0.16% in afternoon trading; higher yields generally pressure long-duration Treasury prices.[4][5] November PCE inflation was reported at 3.8%, above forecasts, while Atlanta Fed business inflation expectations held at 2.5%—mixed inflation signals that may keep rate sensitivity in focus.[1][4]
-- **GLD** (regime: `unknown`): Gold’s main price driver today is macro: bullion fell below \$3,600 as stronger U.S. spending and growth data, alongside oil-driven inflation concerns, reinforced expectations of further Fed rate hikes—pressuring non-yielding gold and GLD.[1][6][7] A partial offset is that gold-backed ETFs have recorded net inflows so far in December, while GLD’s reported holdings were unchanged in the latest update.[7][8]
+- **SPY** (regime: `unknown`): SPY fell about 0.4% premarket as hotter-than-expected inflation and a chip-stock selloff pressured futures, raising concern about the year-end rally[1]. It later reversed those losses and closed up 0.8%, with chip stocks—including Nvidia—recovering and tech leading the advance[2][3].
+- **QQQ** (regime: `unknown`): QQQ rose about 1.2% on Dec. 23 as chipmakers and broader technology shares rebounded, helping offset weakness in Tesla; the move followed a selloff tied to U.S. restrictions on advanced chip sales to China.[1][2][5] A hotter-than-expected inflation reading was shrugged off, while news of a six-month U.S.–China trade-truce extension supported stocks late in the session.[7]
+- **TLT** (regime: `unknown`): November PCE inflation was reported at 3.8%, above forecasts, keeping pressure on long-term Treasuries; the 10-year yield was around 5.025%, while TLT was nearly flat early in the session.[3] TLT finished at $79.89, essentially unchanged from the prior close, despite the yield backdrop.[2]
+- **GLD** (regime: `unknown`): Gold faced pressure from rising oil prices and November inflation data that kept expectations of further Federal Reserve rate hikes alive, with bullion briefly falling below $3,600; later trading showed a recovery, a key driver for GLD’s intraday move.[1][3][8] GLD’s holdings were unchanged at 1,037.78 tonnes, while the fund had seen a 1.42-tonne outflow on Monday; gold-backed ETFs overall recorded December net inflows of about 9 tonnes.[2][7]
 
 ### Risk Flags
-- **Today, Wed. Dec. 23:** The 8:30 a.m. ET release cluster includes November personal income and PCE inflation, Q3 GDP’s third estimate, and durable-goods orders—a notable scheduled volatility risk[3][5].
-- **Today:** November new-home sales are scheduled for 10:00 a.m. ET, another potentially market-moving housing release[3].
-- **Earnings:** No S&P 500 constituent reports are listed for Dec. 23; one S&P 500 company is listed for the Dec. 21–27 week, but the available result does not identify it[2][4].
-- **FOMC/geopolitical events:** No specific FOMC meeting or geopolitical event is identified in the available calendar results for this week.
+- The November PCE inflation report and third-quarter GDP figures were released today, Dec. 23; PCE inflation came in warm, keeping rate expectations in focus.[1][4][6]
+- U.S. equities have a holiday-shortened trading week, with Wednesday the last full trading day reported for the week.[8]
+- Geopolitical risks include continued Strait of Hormuz shipping attacks and uncertainty around possible U.S. chip-export restrictions on China.[1][9]
+- No S&P 500 constituents were scheduled to report earnings today, according to the available earnings calendar.[10]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
