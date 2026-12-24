@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-23 23:52 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-24 19:06 UTC via Perplexity sonar-pro_
 
-## 2026-12-23 Pre-Market Research
+## 2026-12-24 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were up about 0.1–0.2%, while Nasdaq 100 futures were roughly flat to slightly higher in early premarket trading.[1][2]
-- **Economic data:** The day’s scheduled major release was the U.S. PCE inflation report, including core PCE; the available reports do not identify CPI, NFP, PPI, or jobless claims releases today.[1][6]
-- **Fed:** The available reports do not identify a Fed speaker or Fed event scheduled for today.
-- **Asia:** Asian markets were mixed, with Taiwan sharply lower amid chip-export concerns; Japan’s Nikkei and China’s CSI 300 also declined, while Hong Kong edged higher.[2][6]
-- **Europe:** European equities were higher in early trading, with Germany’s DAX, France’s CAC 40, and Britain’s FTSE 100 all advancing.[7]
+- **U.S. futures:** S&P 500 and Nasdaq-100 futures are higher pre-market, up roughly 0.2–0.3% in reports from early Thursday trading.[2][3]
+- **Economic releases:** No major U.S. economic data releases, including CPI, jobs, or claims data, are scheduled today.[7]
+- **Fed events:** No Fed speakers are scheduled today.[7]
+- **Asia:** Most major Asian markets rose: Tokyo, Seoul, and Hong Kong gained, while Shanghai slipped.[1]
+- **Europe:** London and Paris advanced in holiday-shortened trading; Frankfurt was closed.[1]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY fell about 0.4% premarket as hotter-than-expected inflation and a chip-stock selloff pressured futures, raising concern about the year-end rally[1]. It later reversed those losses and closed up 0.8%, with chip stocks—including Nvidia—recovering and tech leading the advance[2][3].
-- **QQQ** (regime: `unknown`): QQQ rose about 1.2% on Dec. 23 as chipmakers and broader technology shares rebounded, helping offset weakness in Tesla; the move followed a selloff tied to U.S. restrictions on advanced chip sales to China.[1][2][5] A hotter-than-expected inflation reading was shrugged off, while news of a six-month U.S.–China trade-truce extension supported stocks late in the session.[7]
-- **TLT** (regime: `unknown`): November PCE inflation was reported at 3.8%, above forecasts, keeping pressure on long-term Treasuries; the 10-year yield was around 5.025%, while TLT was nearly flat early in the session.[3] TLT finished at $79.89, essentially unchanged from the prior close, despite the yield backdrop.[2]
-- **GLD** (regime: `unknown`): Gold faced pressure from rising oil prices and November inflation data that kept expectations of further Federal Reserve rate hikes alive, with bullion briefly falling below $3,600; later trading showed a recovery, a key driver for GLD’s intraday move.[1][3][8] GLD’s holdings were unchanged at 1,037.78 tonnes, while the fund had seen a 1.42-tonne outflow on Monday; gold-backed ETFs overall recorded December net inflows of about 9 tonnes.[2][7]
+- **SPY** (regime: `unknown`): SPY’s main positive driver today was the six-month extension of the U.S.–China trade truce, which eased near-term disruption concerns; the S&P 500 rose about 0.8% in the shortened Christmas Eve session[1][10]. Sticky November PCE inflation at 3.8% remains a countervailing macro concern because it could keep rate-hike expectations elevated[4].
+- **QQQ** (regime: `unknown`): QQQ rose about 0.6% in early trading as the U.S. and China extended their trade truce by six months, lifting tech and chip shares during the shortened Christmas Eve session[1][2]. Gains in Nvidia and Meta outweighed dips in Broadcom and Micron; holiday-thin trading may amplify price moves[1].
+- **TLT** (regime: `unknown`): TLT fell 0.26% to $79.68 today as long-term Treasury yields remained elevated; the 10-year yield was reported above 5% for a third straight close, with sticky inflation reinforcing expectations of a hawkish Fed path.[1][2] TLT has also dropped about 1.75% over the past five trading days, reflecting broader pressure on long-duration Treasury ETFs from rising yields.[7]
+- **GLD** (regime: `unknown`): GLD’s main price driver today is a broad gold rebound: gold rose after soft U.S. PCE data and a weaker dollar, lifting gold ETFs sector-wide[1][6]. Fund-specific data showed GLD holdings fell 0.85 tonnes on Wednesday, while GLD was modestly higher in Thursday trading[2][3].
 
 ### Risk Flags
-- The November PCE inflation report and third-quarter GDP figures were released today, Dec. 23; PCE inflation came in warm, keeping rate expectations in focus.[1][4][6]
-- U.S. equities have a holiday-shortened trading week, with Wednesday the last full trading day reported for the week.[8]
-- Geopolitical risks include continued Strait of Hormuz shipping attacks and uncertainty around possible U.S. chip-export restrictions on China.[1][9]
-- No S&P 500 constituents were scheduled to report earnings today, according to the available earnings calendar.[10]
+- U.S. equities have a shortened session today, with NYSE markets closing at 1:00 p.m. ET; Christmas Day, Friday, Dec. 25, is a market holiday.[1]
+- No major U.S. economic data releases or Fed speakers are scheduled today; weekly jobless claims were released Wednesday instead.[5]
+- Treasury bill auctions are scheduled for 10:00 a.m. ET: $90 billion in 4-week bills and $95 billion in 8-week bills.[5]
+- The available earnings calendar shows Taiwan Semiconductor (TSM) reporting before the market on Monday, Dec. 28; no major U.S. index-constituent earnings are identified in the results.[9]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
