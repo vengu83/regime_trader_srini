@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-24 19:06 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-24 23:48 UTC via Perplexity sonar-pro_
 
 ## 2026-12-24 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 and Nasdaq-100 futures are higher pre-market, up roughly 0.2–0.3% in reports from early Thursday trading.[2][3]
-- **Economic releases:** No major U.S. economic data releases, including CPI, jobs, or claims data, are scheduled today.[7]
-- **Fed events:** No Fed speakers are scheduled today.[7]
-- **Asia:** Most major Asian markets rose: Tokyo, Seoul, and Hong Kong gained, while Shanghai slipped.[1]
-- **Europe:** London and Paris advanced in holiday-shortened trading; Frankfurt was closed.[1]
+- **U.S. futures:** S&P 500 and Nasdaq-100 futures were higher pre-market; one early snapshot showed gains of 0.15% and 0.03%, respectively.[3]
+- **Economic releases:** No major U.S. economic data releases were scheduled today.[7]
+- **Fed:** No Fed speakers were scheduled today.[7]
+- **Asia:** Most regional markets rose in thin holiday trading; Tokyo gained 0.7%, Hong Kong 0.5%, while Shanghai slipped 0.1%.[1]
+- **Europe:** London and Paris traded higher in shortened Christmas Eve sessions, while Frankfurt was closed for the holiday.[1]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY’s main positive driver today was the six-month extension of the U.S.–China trade truce, which eased near-term disruption concerns; the S&P 500 rose about 0.8% in the shortened Christmas Eve session[1][10]. Sticky November PCE inflation at 3.8% remains a countervailing macro concern because it could keep rate-hike expectations elevated[4].
-- **QQQ** (regime: `unknown`): QQQ rose about 0.6% in early trading as the U.S. and China extended their trade truce by six months, lifting tech and chip shares during the shortened Christmas Eve session[1][2]. Gains in Nvidia and Meta outweighed dips in Broadcom and Micron; holiday-thin trading may amplify price moves[1].
-- **TLT** (regime: `unknown`): TLT fell 0.26% to $79.68 today as long-term Treasury yields remained elevated; the 10-year yield was reported above 5% for a third straight close, with sticky inflation reinforcing expectations of a hawkish Fed path.[1][2] TLT has also dropped about 1.75% over the past five trading days, reflecting broader pressure on long-duration Treasury ETFs from rising yields.[7]
-- **GLD** (regime: `unknown`): GLD’s main price driver today is a broad gold rebound: gold rose after soft U.S. PCE data and a weaker dollar, lifting gold ETFs sector-wide[1][6]. Fund-specific data showed GLD holdings fell 0.85 tonnes on Wednesday, while GLD was modestly higher in Thursday trading[2][3].
+- **SPY** (regime: `unknown`): SPY rose 0.8% in Thursday’s shortened session as the U.S. and China extended their trade truce for six months, easing near-term trade concerns; the S&P 500’s sectors all gained, led by communications, energy and financials.[1][2][8] Semiconductor shares lagged after President Trump said he would sign a chip-export bill, tempering the broader positive tone.[1][3]
+- **QQQ** (regime: `unknown`): QQQ rose about 0.5% to $680.84 in Thursday’s shortened session, supported by the six-month extension of the U.S.–China trade truce and gains in major technology holdings, though chip stocks were mixed.[6][7] Elevated Treasury yields near 5% remained a macro headwind for growth stocks.[2]
+- **TLT** (regime: `unknown`): TLT faces a rate headwind: reports point to a December Fed hike to 4.00%–4.25%, with markets weighing further increases in 2027; elevated long-term Treasury yields have pressured the ETF.[1][6] Offsetting that, TLT saw roughly $2 billion in weekly inflows, while it was down about 0.3% at today’s close.[2][7]
+- **GLD** (regime: `unknown`): GLD is tracking a broad gold rebound: spot gold rose about 1.6% this morning after soft U.S. PCE data and a weaker dollar, while GLD was up modestly in trading.[1][6] Fund holdings rose 8.19 tonnes over the week, though GLD shed 0.85 tonnes on Wednesday, tempering the otherwise supportive flow picture.[2][3]
 
 ### Risk Flags
-- U.S. equities have a shortened session today, with NYSE markets closing at 1:00 p.m. ET; Christmas Day, Friday, Dec. 25, is a market holiday.[1]
-- No major U.S. economic data releases or Fed speakers are scheduled today; weekly jobless claims were released Wednesday instead.[5]
-- Treasury bill auctions are scheduled for 10:00 a.m. ET: $90 billion in 4-week bills and $95 billion in 8-week bills.[5]
-- The available earnings calendar shows Taiwan Semiconductor (TSM) reporting before the market on Monday, Dec. 28; no major U.S. index-constituent earnings are identified in the results.[9]
+- U.S. equities trade a shortened session today, with NYSE markets scheduled to close at 1:00 p.m. ET; the early close can mean thinner liquidity later in the session.[1]
+- Christmas Day is Friday, Dec. 25, when U.S. exchanges are closed.[1]
+- Weekly jobless claims are scheduled for 8:30 a.m. ET today, a routine labor-market release.[3]
+- No earnings releases are listed for today, and the available weekly calendar shows no earnings releases this week.[10]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
