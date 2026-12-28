@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-26 00:29 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-28 22:52 UTC via Perplexity sonar-pro_
 
-## 2026-12-26 Pre-Market Research
+## 2026-12-28 Pre-Market Research
 
 ### Macro Context
-- **S&P 500 and Nasdaq futures:** Available reports showed S&P 500 futures up 0.71% and Nasdaq 100 futures up 0.46%, but these are holiday-session figures—not a verified live pre-market quote for today.[4]
-- **U.S. economic releases:** No major release is listed in the available calendar for Dec. 26; the calendar marks the date without an economic-report event.[6]
-- **Fed commentary:** No Fed speaker event is listed for today in the available calendar.[6]
-- **Asia:** Japan’s Nikkei fell about 0.56% and China’s Shanghai Composite fell about 0.42% in thin holiday trading; many regional markets were closed.[7]
-- **Europe:** Most European markets were closed for the Christmas holiday, so there was no regular overnight session to report.[1][2]
+- **U.S. futures:** S&P 500 futures were down about 0.5%; Nasdaq futures were down roughly 0.6%–1.1% in reported premarket snapshots, with tech shares leading losses[1][3][8].
+- **Economic releases:** The available reports do not identify a scheduled U.S. economic data release for today.
+- **Fed:** The available reports do not identify a Fed speaker event or scheduled Fed commentary today.
+- **Asia:** Asian markets mostly declined, with technology shares under pressure amid concerns about tighter U.S. restrictions on advanced chip exports to China[4][10].
+- **Europe:** European futures rose about 0.3% and European markets opened higher; London was closed for a holiday[8][10].
 
 ### Ticker News
-- **SPY** (regime: `unknown`): U.S. markets are closed today, Saturday, Dec. 26, so SPY has no regular-session price move today. The latest session (Dec. 24) saw SPY rise 0.8%; an extended U.S.–China trade truce supported sentiment, while slightly hotter PCE inflation reinforced expectations of Fed rate increases in 2027.[1][2][7]
-- **QQQ** (regime: `unknown`): QQQ rose 0.53% in the Dec. 24 session, while semiconductor shares lagged; tech gains and trade-truce headlines offered support, but chip-policy uncertainty and higher rates remain potential headwinds.[9] The fund also continues to draw substantial investor inflows, though proposed U.S. restrictions on AI-chip exports to China and possible Beijing retaliation pose a risk to its technology-heavy holdings.[1][10]
-- **TLT** (regime: `unknown`): TLT faces conflicting signals: long-term yields slid recently and investors added about $3.23 billion to the fund this month, supportive of prices, while the 10-year Treasury yield finished above 5% and firm rate-hike expectations weighed on long-duration bonds; TLT fell 0.8% over the week.[7][9] The latest reported weekly fund flows showed roughly $2 billion of inflows, but U.S. markets are closed today, so there is no live session price move to report.[1]
-- **GLD** (regime: `unknown`): GLD rose 0.34% to $332.44 in its latest session on Dec. 24; reported holdings were unchanged at 1,036.93 tonnes, after gaining 8.19 tonnes over seven trading days.[1][6] Gold ETF inflows and easing dollar pressure supported prices, while higher yields and expectations of further Fed rate hikes remain headwinds.[2][3][7]
+- **SPY** (regime: `unknown`): SPY faced pressure from geopolitical and trade risks: news of a U.S. strike on Cuba and tighter chip-export controls weighed on equities, with technology shares among the decliners.[2][4] At midday, SPY was down about 0.4%, with mega-cap weakness driving more of the decline than broad sector weakness; there was no major U.S. economic data or large-cap earnings release that morning.[1][5]
+- **QQQ** (regime: `unknown`): QQQ faced pressure from chipmakers after renewed U.S. restrictions on advanced AI-chip exports to China raised concerns about semiconductor sales and potential Chinese retaliation; geopolitical tension following U.S. strikes on Cuba added to the risk-off mood.[11][16] QQQ ultimately closed down 0.28% on Dec. 28, with chip stocks rebounding somewhat later in the session.[18]
+- **TLT** (regime: `unknown`): Recent macro pressure remains the key driver: hotter-than-expected inflation has reinforced expectations of further Fed rate hikes in 2027, a headwind for long-duration Treasuries and TLT.[4] TLT was flat at $79.67 on Dec. 28; recent coverage also noted its 0.73% decline as the 20-year Treasury yield rose from 5.41% to 5.46% over Dec. 17–24.[8][2]
+- **GLD** (regime: `unknown`): GLD fell about 1% on December 28 as a firmer U.S. dollar and renewed expectations of Federal Reserve rate hikes pressured gold; the fund was also lower in premarket trading after geopolitical headlines failed to support bullion[2][4][5][6]. Separately, GLD’s shares outstanding rose 1.2% week over week—an estimated $1.4 billion inflow—while reported holdings were unchanged at 1,036.93 tonnes as of December 24[1][2].
 
 ### Risk Flags
-- **Today, Saturday, Dec. 26:** U.S. equity markets are closed for the weekend; the next regular session is Monday, Dec. 28.[3][8]
-- **Week of Dec. 28–Jan. 1:** No major U.S. CPI, jobs report, or FOMC decision is scheduled; the next listed CPI release is Jan. 13, jobs report Jan. 8, and FOMC decision Jan. 27.[5][6]
-- **Friday, Jan. 1:** U.S. markets are closed for New Year’s Day.[1][9]
-- **Major constituent earnings and current geopolitical risks:** The available calendar results do not identify a major earnings event or a specific geopolitical risk flag for this week.
+- The Fed’s December 8–9 FOMC meeting minutes are scheduled for Wednesday, Dec. 30 at 2:00 p.m. ET.[1][3]
+- Initial jobless claims are scheduled for Thursday, Dec. 31 at 8:30 a.m. ET.[8]
+- No FOMC meeting, CPI, PPI, or jobs report is scheduled this week; CPI is next scheduled for Jan. 13, 2027.[2][4]
+- No notable major-company earnings are flagged for the week, and U.S. markets close Friday, Jan. 1, for the holiday.[9]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
