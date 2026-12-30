@@ -1,26 +1,26 @@
 # Market Research
-_Generated: 2026-12-30 00:58 UTC via Perplexity sonar-pro_
+_Generated: 2026-12-30 19:50 UTC via Perplexity sonar-pro_
 
 ## 2026-12-30 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were slightly lower, about 0.06%, and Nasdaq 100 futures were down about 0.09% in the cited premarket snapshot.[1]
-- **Economic calendar:** Scheduled items include MBA mortgage applications, Chicago PMI, metro-area employment data, and weekly EIA crude inventories; no CPI, payrolls, PPI, or jobless-claims release appears in the cited calendar.[8]
-- **Fed:** FOMC minutes from the December 8–9 meeting are scheduled for 2:00 p.m. ET; no Fed speakers are listed.[2][8]
-- **Asia:** Asian stocks declined overall in overnight trading, according to one market report.[5]
-- **Europe:** European indexes were reported higher, though another update described European equities as retreating, indicating mixed reports on the session.[3][10]
+- **US futures:** S&P 500 futures were near flat to slightly higher, while Nasdaq-100 futures were up roughly 0.3%–0.6% in reports from this morning.[2][6][7]
+- **US economic calendar:** Chicago PMI is scheduled for 9:45 a.m. ET and weekly oil inventories for 10:30 a.m.; no CPI, PPI, payrolls, or jobless-claims release was listed in the cited calendar.[8]
+- **Fed:** Minutes from the December 8–9 FOMC meeting are scheduled for 2:00 p.m. ET; the cited calendar lists no Fed speakers today.[8]
+- **Asia:** Markets were mixed at the close: Hang Seng and Shanghai rose, as did the Nikkei, while Kospi and ASX 200 fell.[4][10]
+- **Europe:** Early trading was higher, with STOXX Europe 600, DAX, and FTSE 100 all up.[10]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY fell about 0.3% on Dec. 29 as weakness in technology and chipmakers weighed on the S&P 500; new U.S. restrictions on advanced-chip exports to China added pressure to the sector.[1][4] No major economic data or earnings are scheduled for Dec. 30, leaving tech-sector trading and broader market sentiment as the main near-term drivers.[4]
-- **QQQ** (regime: `unknown`): QQQ faced pressure on Dec. 29 as U.S. equities retreated, with tech and AI-related concerns weighing on Nasdaq-100 exposure; chipmakers were also under pressure ahead of new U.S. export controls, while geopolitical risk added to the cautious tone.[5][6] No ETF-specific catalyst stood out in the available coverage.
-- **TLT** (regime: `unknown`): TLT fell about 0.3% on Dec. 29 as Treasury yields climbed: the 10-year yield moved above 5% after weak Treasury auctions, pressuring long-duration bonds; Wednesday’s Fed minutes are a near-term macro catalyst. [2][4][5] Ken Fisher’s firm reportedly sharply increased its TLT stake, but that disclosure is a secondary ETF-specific headline; the immediate price driver appears to be rising yields. [1][5]
-- **GLD** (regime: `unknown`): GLD faced downward pressure on Dec. 29 as gold slid, Treasury yields and the U.S. dollar rose, and markets priced a high chance of a January Fed rate hike; gold-related stocks also weakened.[1][5] GLD’s reported holdings fell by 0.57 tonnes to 1,036.36 tonnes, adding a fund-specific outflow signal.[2]
+- **SPY** (regime: `unknown`): SPY has no clear ETF-specific catalyst; it is tracking a mostly flat, cautious market, with technology weakness and chip-export/AI concerns weighing on sentiment. Traders are also watching the 2:00 p.m. ET release of the December FOMC minutes, while rising Treasury yields remain a broader headwind.[3][4][5]
+- **QQQ** (regime: `unknown`): QQQ-specific flow was a headwind: it saw an estimated $6.39 billion in outflows on Monday, while semiconductor-fund SOXX also had outflows[1]. For today, QQQ was up about 0.6% premarket as tech steadied after two down sessions, but lingering AI-trade concerns and upcoming Fed minutes kept investors cautious[4].
+- **TLT** (regime: `unknown`): TLT was down about 0.23% today as the 10-year Treasury yield hovered near 5.08%, extending pressure on long-duration bonds; a $44 billion Treasury auction and weak recent auction demand add to the yield risk.[1][4][7] The Fed’s December meeting minutes are due at 2 p.m.; any hawkish signal could push yields higher and weigh further on TLT.[1]
+- **GLD** (regime: `unknown`): GLD was down about 0.4%–0.6% intraday on Dec. 30 as gold slid to a five-week low ahead of the Federal Reserve minutes; expectations for further Fed rate hikes and elevated Treasury yields are weighing on non-yielding gold.[2][7][9] ETF-specific holdings data showed a modest 0.57-tonne reduction in GLD holdings on Dec. 28, while spot gold was reported near a watched support level—adding downside sensitivity if selling continues.[1][3]
 
 ### Risk Flags
-- The Fed will release minutes from its December 8–9 FOMC meeting at 2:00 p.m. ET today, a potential rates-related volatility catalyst[1].
-- Chicago PMI is scheduled for 9:45 a.m. ET today; weekly EIA crude inventories are scheduled for 10:30 a.m. ET[4][7].
-- No notable large-cap earnings are scheduled for today, and the broader week is reported to have no major earnings[8][9].
-- The final trading week appears relatively quiet otherwise; Thursday’s jobless claims are listed at 8:30 a.m. ET, while January 1 is a market holiday[9].
+- **Today, Wed. Dec. 30:** FOMC minutes from the Dec. 8–9 meeting are scheduled for 2:00 p.m. ET, a potential market-moving event as investors parse the Fed’s policy discussion.[2][7]
+- **Today:** Chicago PMI is due at 9:45 a.m. ET and the weekly EIA petroleum report at 10:30 a.m. ET; both may affect sentiment in their respective areas.[3][8]
+- **Thu. Dec. 31:** Initial jobless claims are scheduled for 8:30 a.m. ET; SIFMA recommends an early close for fixed-income markets at 2:00 p.m. ET.[2]
+- **Fri. Jan. 1:** U.S. stock markets are closed for New Year’s Day.[2][9]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
