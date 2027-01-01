@@ -1,27 +1,25 @@
 # Market Research
-_Generated: 2026-12-31 20:04 UTC via Perplexity sonar-pro_
+_Generated: 2027-01-01 00:57 UTC via Perplexity sonar-pro_
 
-## 2026-12-31 Pre-Market Research
+## 2027-01-01 Pre-Market Research
 
 ### Macro Context
-- **U.S. futures:** S&P 500 futures were down about 0.4%–0.5%, while Nasdaq-100 futures were down about 0.4%–0.6% in early premarket snapshots[1][4][5].
-- **Economic releases:** The available calendar information does not verify whether U.S. economic data are scheduled today.
-- **Fed:** The available information reports no verified Fed speaker event today; it notes that the prior day’s FOMC minutes showed almost all officials viewed further rate increases as appropriate in their baseline outlook[1].
-- **Asia:** Trading was closed in Japan and South Korea; Hong Kong’s Hang Seng rose 0.2% and Shanghai’s Composite gained 0.8%[10].
-- **Europe:** Markets were mixed, with several closed or on shortened hours; the Stoxx 600 was down 0.1% in a reported snapshot[9].
+- **S&P 500 and Nasdaq futures:** No live pre-market direction today; CME equity-index futures are closed for New Year’s Day and are scheduled to reopen Sunday evening.[3][4]
+- **U.S. economic data:** No scheduled U.S. releases are identified in the available calendar results; U.S. markets are closed for the holiday.[2][3]
+- **Fed commentary:** No Fed speaker events are identified in the available results.
+- **Asia:** Major markets including Japan, mainland China, and Hong Kong are closed today, so there is no regular-session move to report.[1][8]
+- **Europe:** Major European exchanges, including the LSE and Euronext, are closed today; no regular-session move is available.[3][9]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): SPY is under pressure on the final trading day of 2026: midday reports put it down about 1.3%, with all 11 S&P sector funds lower and technology among the weakest.[2] A sharp oil-price jump amid renewed Iran-strike concerns, higher copper prices, and Fed minutes seen as raising the possibility of 2027 rate hikes add inflation and interest-rate headwinds.[2][6]
-- **QQQ** (regime: `unknown`): QQQ is under pressure in thin year-end trading, down roughly 1.4%–1.7% in reports, as investors rotate away from growth and technology; semiconductor weakness is adding to the drag.[2][3][5] Rising crude and Treasury yields are weighing on broader risk appetite, while no major QQQ-specific fund event appears in the available reports.[5][8]
-- **TLT** (regime: `unknown`): TLT is under pressure today: it fell roughly 1.3% as Treasury yields climbed, with the 10-year around 5.18% and the 30-year near 5.57% by late morning[1][8]. Higher oil prices and reports of possible renewed U.S. strikes on Iran have stoked inflation concerns, while expectations of another Fed hike add to the yield headwind for long-duration bonds[5][7].
-- **GLD** (regime: `unknown`): GLD is up about 1.6% today as gold rebounds on the final trading day of 2026; broad sector funds are lower while oil and precious metals rise, supporting a shift toward commodities.[1][2] The move comes against a weaker backdrop for gold: recent Fed minutes signaled support for further rate hikes, which can pressure bullion, and GLD remains sharply lower for the year.[1][5]
+- **SPY** (regime: `unknown`): SPY fell about 0.9% in the final 2026 session, tracking broader U.S. equity losses; there was no reported ETF-specific catalyst.[1][5] Near-term pressure came from surging oil and geopolitical tensions, alongside concerns about sticky inflation and a more hawkish Fed outlook; U.S. markets are closed today, January 1.[3][5]
+- **QQQ** (regime: `unknown`): QQQ fell more than 1% in the final 2026 session as large-cap tech weakened; rising oil prices and bond yields, alongside concern about further Fed rate hikes, added pressure on the Nasdaq-100. New U.S. chip-export restrictions and possible Chinese retaliation were another headwind for semiconductor-linked holdings.[1][4]
+- **TLT** (regime: `unknown`): TLT fell 1.74% on Dec. 31 as long-term Treasury yields rose; reports cited a hawkish tone in Fed minutes and renewed expectations of rate hikes, both pressures on long-duration bonds.[2][4][6] The ETF also recently saw substantial inflows, but that demand has not offset the yield-driven price pressure.[1]
+- **GLD** (regime: `unknown`): GLD rose about 1.4% on Dec. 31 as gold rebounded, but the near-term macro backdrop remains a headwind: Fed minutes pointed to more rate hikes in 2027, while the U.S. dollar strengthened and yields stayed elevated.[2][7] Gold’s bounce and renewed geopolitical concerns may support the ETF, though trading is closed today, Jan. 1, so the next price move will be in the next session.[5][6]
 
 ### Risk Flags
-- **Dec. 31:** No major U.S. earnings are scheduled; the day’s economic calendar does not flag a major release.[7]
-- **Jan. 1:** U.S. markets observe the New Year’s Day holiday; no major scheduled market catalyst was identified.
-- **Jan. 5–8:** The first week of January brings ISM, JOLTS, ADP and the December jobs report, with the jobs report due Jan. 8.[7]
-- **Jan. 13:** December CPI is scheduled for 8:30 a.m. ET.[4]
-- **Jan. 26–27:** The next FOMC meeting is scheduled; its rate decision is expected Jan. 27.[1][4]
+- **Friday, Jan. 1:** U.S. equity markets are closed for New Year’s Day.[1]
+- **Jan. 4–8:** No major index-constituent earnings are indicated in the available calendar; the listed reports are smaller companies, including Constellation Brands on Jan. 6 and Lamb Weston on Jan. 7.[4][6]
+- **Macro/Fed:** The available results do not confirm any CPI, jobs report, or FOMC event for Jan. 4–8.
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
