@@ -1,24 +1,26 @@
 # Market Research
-_Generated: 2027-01-01 20:16 UTC via Perplexity sonar-pro_
+_Generated: 2027-01-02 00:57 UTC via Perplexity sonar-pro_
 
-## 2027-01-01 Pre-Market Research
+## 2027-01-02 Pre-Market Research
 
 ### Macro Context
-- **S&P 500 and Nasdaq futures:** No live pre-market direction is available; CME futures are closed for New Year’s Day and are scheduled to reopen Sunday evening ET.[2][4]
-- **U.S. economic data:** No scheduled U.S. economic releases are identified in the available information; U.S. markets and Fedwire are closed for the holiday.[2]
-- **Fed commentary:** No Fed speaker events are identified in the available information; Fedwire is closed today.[2]
-- **Overnight markets:** Major global markets, including Japan, China, South Korea, France, Germany, and Britain, are closed today; the cited prior session saw Hong Kong’s Hang Seng up 0.2% and Shanghai’s Composite up 0.8%.[1][8]
+- **U.S. futures:** S&P 500 futures were down 2.33% and Nasdaq 100 futures down 2.53% in the available premarket snapshot, timestamped 21:59 UTC; January 2 is a Saturday, so these are not live Saturday-session prices.[1][5]
+- **U.S. data:** No U.S. economic releases are listed for today; the calendar source identifies January 2 as a weekend day and lists construction spending for January 4.[4]
+- **Fed:** No Fed speaker event is listed for today; the next listed speaker is Governor Michael Barr on January 4.[4]
+- **Asia:** Japan and South Korea were closed for the holiday; other open Asian markets were described as mixed in subdued trading.[2][7]
+- **Europe:** European markets were mixed in the latest reported session; Germany was closed, while some other markets had shortened hours.[2][7]
 
 ### Ticker News
-- **SPY** (regime: `unknown`): U.S. markets are closed for New Year’s Day, so SPY has no regular-session trading today; it ended Dec. 31 down 0.85% amid a fourth consecutive daily decline in the S&P 500.[3][4] The key near-term macro risk is the reported rise in oil and Treasury yields after news of possible renewed U.S. strikes on Iran, while technology weakness also weighed on equities into year-end.[3]
-- **QQQ** (regime: `unknown`): U.S. markets are closed today for New Year’s Day, so QQQ will not trade; it ended 2026 down 1.06% after a fourth consecutive losing session.[2][4] The main near-term pressure points are hawkish Fed minutes and a stronger dollar, while new U.S. restrictions on China’s access to advanced chips add uncertainty for Nasdaq-heavy semiconductor stocks.[2][5][6]
-- **TLT** (regime: `unknown`): TLT fell 1.74% to $77.79 on Dec. 31 as Treasury yields rose; reports cited a 10-year yield above 5.1% and Fed minutes signaling possible further rate hikes in 2027, both headwinds for long-duration bonds.[3][5][7] No ETF-specific issuer event surfaced; the immediate price driver is the rate outlook, with trading closed today for New Year’s Day.
-- **GLD** (regime: `unknown`): GLD may get support from bullion’s rebound on Dec. 31, attributed to renewed Middle East tensions, rising U.S. jobless claims, and safe-haven demand.[3] The counterweight is pressure from expectations of higher interest rates and a stronger dollar, which can weigh on gold; the Fed’s January meeting is a key near-term catalyst.[1][4]
+- **SPY** (regime: `unknown`): SPY has no ETF-specific catalyst identified; the main near-term pressure is macro: oil rose on uncertainty over possible renewed U.S. strikes on Iran, while Treasury yields also climbed, weighing on stocks in the final 2026 session.[2][6] SPY fell 0.85% on Dec. 31, and reports flagged weak market breadth, sticky inflation, and a hawkish Fed as additional headwinds.[1][3]
+- **QQQ** (regime: `unknown`): QQQ fell 1.06% on Dec. 31 as big-tech shares declined, leaving the Nasdaq-100 ETF under pressure heading into the next session.[3][7] Reports that traders were pricing in possible Fed rate hikes in 2027 add a macro headwind for growth-oriented stocks, though U.S. markets are closed today, Saturday, Jan. 2.[2][10]
+- **TLT** (regime: `unknown`): TLT fell 1.74% to $77.79 on Dec. 31 as the 10-year Treasury yield rose to 5.21%, extending a sharp year-end selloff in long-duration bonds[12][11]. Hawkish Fed minutes pointing to further rate hikes in 2027, alongside inflation concerns, remain the main near-term headwinds for TLT[11][17].
+- **GLD** (regime: `unknown`): GLD rose 1.44% on Dec. 31 as gold rebounded on Middle East tensions, higher U.S. jobless claims, and safe-haven demand; its holdings were unchanged at 1,034.36 tonnes at year-end.[2][3] The counterweight is a hawkish Fed and inflation concerns tied to copper tariffs, which could keep rates higher and weigh on gold; U.S. markets are closed today, Jan. 2.[3][4]
 
 ### Risk Flags
-- U.S. equities are closed today, Friday, Jan. 1, for New Year’s Day; regular trading resumes Monday, Jan. 4.[1][5]
-- The available earnings calendars show no major index-constituent earnings concentration for the week of Jan. 4; Constellation Brands is listed for Jan. 6.[2][9]
-- The available results do not identify a major scheduled U.S. macro release or FOMC event for this week.
+- U.S. equities are closed Friday, Jan. 1, for New Year’s Day; the first regular trading session is Monday, Jan. 4.[1][5]
+- JOLTS is scheduled for Tuesday, Jan. 5 at 10:00 a.m. ET, a labor-market data release to watch.[3]
+- The December jobs report is scheduled for Friday, Jan. 8, a key labor-market catalyst.[1][6]
+- No major index-constituent earnings are flagged this week in the available calendar; Constellation Brands is listed for Jan. 6.[2]
 
 ### Regime Alignment Assessment
 No current regime data available — run the bot to generate regime_insights.md.
