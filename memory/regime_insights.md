@@ -1,6 +1,6 @@
 # Regime Insights
 
-_Updated 2027-01-02 by End of Day Review_
+_Updated 2027-01-02 by Weekly Regime Summary_
 
 ## Current Regimes
 
